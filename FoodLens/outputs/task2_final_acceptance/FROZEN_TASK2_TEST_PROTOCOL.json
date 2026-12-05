@@ -1,0 +1,59 @@
+{
+  "protocol_version": 1,
+  "purpose": "Nutrition5k-student final test evaluation after explicit test-run authorization",
+  "status": "frozen candidates; test not run",
+  "test_split_read_during_this_phase": false,
+  "planned_sample_count": 506,
+  "planned_sample_count_verified": false,
+  "shared_metrics": {
+    "text": ["BLEU-1", "BLEU-2", "BLEU-3", "BLEU-4", "METEOR", "ROUGE-L", "CIDEr-D"],
+    "structure": ["JSON valid rate", "Schema compliance rate"],
+    "ingredients": ["precision", "recall", "F1", "mass-weighted recall"],
+    "item_mass": ["union MAE", "union MSE", "fixed-denominator MAE", "fixed-denominator MSE", "FN mass", "FP mass", "matched-item absolute error"],
+    "dish_fields": ["MAE", "MSE", "PMAE"],
+    "runtime": ["inference time", "samples per second"],
+    "matching": "exact ingredient names; aggregate duplicate names; missing/extra ingredients contribute errors; same sample IDs for every model",
+    "text_protocol": "canonical JSON serialization and shared COCO-caption PTB tokenizer"
+  },
+  "models": {
+    "B1": {
+      "checkpoint": "checkpoints/b1_nutrition5k_student_continue30/best.pt",
+      "config": "configs/b1_nutrition5k_student_continue30.yaml",
+      "tokenizer": "data/processed/nutrition5k_student/b1_json_tokenizer.json",
+      "decoding": "greedy, train-stat numeric constrained",
+      "constraint_source": "training split only"
+    },
+    "B2": {
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "adapter": null,
+      "precision": "BF16",
+      "decoding": {"do_sample": false, "max_new_tokens": 256},
+      "image_processor": {"min_pixels": 200704, "max_pixels": 401408}
+    },
+    "B3": {
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "adapter": "cloud_results/FoodLens_B2_B3_Results/outputs/qwen3vl_qlora/best_adapter",
+      "adapter_equals_epoch_03_sha256": "A3DA2B8EE4A71A847B394FDC3CE06B7A42AF284A54A7618B5A623A26D842A427",
+      "precision": "BF16",
+      "decoding": {"do_sample": false, "max_new_tokens": 256},
+      "image_processor": {"min_pixels": 200704, "max_pixels": 401408},
+      "dish_only_calibration": {
+        "fit_source": "full validation aggregate, after a 5-fold OOF diagnostic",
+        "config": "outputs/task2_final_acceptance/b3_dish_numeric_calibration.json",
+        "item_weights_changed": false,
+        "test_split_used_for_fit": false
+      }
+    },
+    "B4": {
+      "checkpoint": "checkpoints/b4_nutrition5k_student_pos_weight_raw/best.pt",
+      "config": "configs/b4_nutrition5k_student_pos_weight_raw.yaml",
+      "ingredient_vocab": "data/processed/nutrition5k_student/ingredient_vocab.json",
+      "target_stats": "data/processed/nutrition5k_student/b4_target_stats.json",
+      "input_size": 224,
+      "ingredient_threshold": 0.4,
+      "threshold_rule": "selected on validation set by micro F1, tie nearest 0.5"
+    }
+  },
+  "test_selection_or_tuning": false,
+  "known_runner_gap": "B1 and B4 current analysis scripts are validation-only; add split=test inference with a confirmation guard and a shared prediction aggregator before execution. B4 must use frozen threshold 0.4 without a test threshold scan. B2 runner already has a gated --split test --allow-test option."
+}

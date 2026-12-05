@@ -1,0 +1,81 @@
+{
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "adapter": "outputs/qwen3vl_qlora/epoch_03",
+  "quantized": false,
+  "split": "val",
+  "samples": 414,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 256
+  },
+  "metrics": {
+    "json_valid_rate": 1.0,
+    "schema_compliance_rate": 1.0,
+    "ingredient_precision": 0.6060393258426966,
+    "ingredient_recall": 0.48564997186268993,
+    "ingredient_f1": 0.5392064979693846,
+    "item_weight_mae_g": 31.454875962360994,
+    "item_weight_mse_g2": 2575.937232677502,
+    "item_weight_pairs": 2338,
+    "item_weight_absolute_error_quantiles_g": {
+      "median": 16.0,
+      "p90": 79.0,
+      "p99": 188.26000000000022,
+      "max": 454.0
+    },
+    "dish_mae": {
+      "total_weight_g": 59.7231884057971,
+      "total_calories_kcal": 99.47705314009661,
+      "protein_g": 7.545893719806763,
+      "fat_g": 6.95024154589372,
+      "carbohydrate_g": 6.116183574879227
+    },
+    "dish_mse": {
+      "total_weight_g": 8287.506521739131,
+      "total_calories_kcal": 22635.752826086955,
+      "protein_g": 163.67502415458935,
+      "fat_g": 117.31840579710145,
+      "carbohydrate_g": 93.1266425120773
+    },
+    "dish_absolute_error_quantiles": {
+      "total_weight_g": {
+        "median": 35.5,
+        "p90": 129.7,
+        "p99": 321.48,
+        "max": 597.0
+      },
+      "total_calories_kcal": {
+        "median": 66.15,
+        "p90": 241.26999999999995,
+        "p99": 543.0300000000001,
+        "max": 824.3
+      },
+      "protein_g": {
+        "median": 4.100000000000001,
+        "p90": 18.200000000000003,
+        "p99": 56.540000000000006,
+        "max": 72.9
+      },
+      "fat_g": {
+        "median": 4.100000000000001,
+        "p90": 18.069999999999997,
+        "p99": 35.67100000000001,
+        "max": 56.8
+      },
+      "carbohydrate_g": {
+        "median": 3.450000000000001,
+        "p90": 15.419999999999995,
+        "p99": 35.446000000000026,
+        "max": 52.599999999999994
+      }
+    },
+    "samples": 414,
+    "BLEU-1": 0.6123198437156806,
+    "BLEU-2": 0.48478404696604666,
+    "BLEU-3": 0.4068695120943144,
+    "BLEU-4": 0.331993074203236,
+    "METEOR": 0.40603631038651006,
+    "ROUGE-L": 0.6482442840566418,
+    "CIDEr-D": 0.4739998276857105
+  }
+}

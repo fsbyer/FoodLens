@@ -1,0 +1,91 @@
+{
+  "cloud_result_root": "FoodLens\\cloud_results\\FoodLens_B2_B3_Results",
+  "b3_history_epochs": 3,
+  "history_epochs": [
+    1,
+    2,
+    3
+  ],
+  "b3_best_validation_epoch": 3,
+  "b3_selected_checkpoint_metric": "CIDEr-D",
+  "b3_epoch_seconds_sum": 17893.171805262566,
+  "b3_epoch_hours_sum": 4.970325501461824,
+  "b3_epoch_artifacts": {
+    "epoch_01": {
+      "required_files_present": true,
+      "validation_predictions": 414,
+      "validation_ids_unique": true,
+      "metrics_samples": 414,
+      "adapter_size_bytes": 174663096
+    },
+    "epoch_02": {
+      "required_files_present": true,
+      "validation_predictions": 414,
+      "validation_ids_unique": true,
+      "metrics_samples": 414,
+      "adapter_size_bytes": 174663096
+    },
+    "epoch_03": {
+      "required_files_present": true,
+      "validation_predictions": 414,
+      "validation_ids_unique": true,
+      "metrics_samples": 414,
+      "adapter_size_bytes": 174663096
+    }
+  },
+  "b2_zero_shot_bf16_predictions": 414,
+  "b2_nf4_internal_predictions": 414,
+  "b3_epoch03_bf16_predictions": 414,
+  "all_qwen_validation_ids_match": true,
+  "best_adapter_matches_epoch03_sha256": true,
+  "best_adapter_sha256": "a3da2b8ee4a71a847b394fdc3ce06b7a42af284a54a7618b5a623a26d842a427",
+  "epoch03_adapter_sha256": "a3da2b8ee4a71a847b394fdc3ce06b7a42af284a54a7618b5a623a26d842a427",
+  "base_model_weight_files_found_in_export": [],
+  "base_model_weights_included_in_export": false,
+  "run_config": {
+    "config": "configs/qwen3vl_qlora_cloud.yaml",
+    "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+    "data_dir": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/data/cloud_qwen3vl",
+    "image_root": "/root/autodl-tmp/B2_B3_AutoDL",
+    "output_dir": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/outputs/qwen3vl_qlora",
+    "resume": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/outputs/qwen3vl_qlora/epoch_02",
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "grad_accum_steps": 16,
+    "warmup_ratio": 0.03,
+    "grad_clip": 1.0,
+    "min_pixels": 200704,
+    "max_pixels": 401408,
+    "max_new_tokens": 256,
+    "seed": 20261202
+  },
+  "train_ingredient_vocab_size": 151,
+  "validation_target_oov_name_count": 5,
+  "fixed_evaluation_axis_size": 157,
+  "code_sync": {
+    "qwen3vl_cloud_common.py": {
+      "cloud_copy_sha256": "d57b795a810cb93103c2b2118fb92c9b9e14fa4804dd522c8862edc45211627e",
+      "local_sha256": "d57b795a810cb93103c2b2118fb92c9b9e14fa4804dd522c8862edc45211627e",
+      "identical": true
+    },
+    "qwen3vl_sft.py": {
+      "cloud_copy_sha256": "e943d0da3af098c9daa881147776673e040e9d2e34fc3da32d6bc07b72fa29de",
+      "local_sha256": "e943d0da3af098c9daa881147776673e040e9d2e34fc3da32d6bc07b72fa29de",
+      "identical": true
+    },
+    "qwen3vl_infer.py": {
+      "cloud_copy_sha256": "4dcbdad94bfe8a464ca24ce23b5987db350ed8838750214077bef39759b5ddce",
+      "local_sha256": "4dcbdad94bfe8a464ca24ce23b5987db350ed8838750214077bef39759b5ddce",
+      "identical": true
+    },
+    "qwen3vl_cloud_preflight.py": {
+      "cloud_copy_sha256": "af428cebccf986e5749f6945737625fe9a1a9c910b3757bc7fcfd8ffce069fdf",
+      "local_sha256": "af428cebccf986e5749f6945737625fe9a1a9c910b3757bc7fcfd8ffce069fdf",
+      "identical": true
+    }
+  }
+}

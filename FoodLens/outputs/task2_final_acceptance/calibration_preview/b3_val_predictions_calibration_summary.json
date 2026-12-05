@@ -1,0 +1,16 @@
+{
+  "input_jsonl": "cloud_results\\FoodLens_B2_B3_Results\\outputs\\qwen3vl_inference\\b3_epoch03_bf16\\val\\predictions.jsonl",
+  "output_jsonl": "outputs\\task2_final_acceptance\\calibration_preview\\b3_val_predictions.jsonl",
+  "calibration_json": "outputs\\task2_final_acceptance\\b3_dish_numeric_calibration.json",
+  "samples": 414,
+  "calibrated_object_predictions": 414,
+  "non_object_predictions_preserved": 0,
+  "scales": {
+    "total_weight_g": 1.215705635815822,
+    "total_calories_kcal": 1.3914490027882518,
+    "protein_g": 1.3377619464832058,
+    "fat_g": 1.6960284853464827,
+    "carbohydrate_g": 1.2364750698903257
+  },
+  "raw_input_untouched": true
+}

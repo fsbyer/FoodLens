@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "source_split": "validation",
+  "source_samples": 414,
+  "method": "per-field aggregate target_sum / prediction_sum",
+  "applies_to": [
+    "total_weight_g",
+    "total_calories_kcal"
+  ],
+  "scales": {
+    "total_weight_g": 0.8366855253429039,
+    "total_calories_kcal": 0.7626868567037136
+  },
+  "evidence": "5-fold OOF calibration improved MAE/MSE for both fields; it did not improve per-sample median absolute error",
+  "fit_on_full_validation_after_oof_diagnostic": true,
+  "test_split_read": false
+}

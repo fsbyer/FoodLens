@@ -1,0 +1,16 @@
+{
+  "pretrained_false_architecture_build": "passed",
+  "split": "not applicable; CPU construction smoke",
+  "patches": [
+    1,
+    196,
+    512
+  ],
+  "decoder_logits": [
+    1,
+    1,
+    4965
+  ],
+  "clip_projection_removed": true,
+  "purpose": "generic checkpoint restore path constructs architecture without downloading/requiring pretrained weights; checkpoint state dict then supplies them"
+}

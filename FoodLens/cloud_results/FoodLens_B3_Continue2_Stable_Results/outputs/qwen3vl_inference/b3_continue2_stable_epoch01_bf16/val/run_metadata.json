@@ -1,0 +1,87 @@
+{
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+  "quantized": false,
+  "split": "val",
+  "samples": 414,
+  "inference_dtype": "bfloat16",
+  "preprocessing": {
+    "min_pixels": 200704,
+    "max_pixels": 401408
+  },
+  "evaluation_batch_size": 4,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 256
+  },
+  "metrics": {
+    "json_valid_rate": 1.0,
+    "schema_compliance_rate": 1.0,
+    "ingredient_precision": 0.5844875346260388,
+    "ingredient_recall": 0.47495779403489025,
+    "ingredient_f1": 0.5240608506674945,
+    "item_weight_mae_g": 31.56003365586874,
+    "item_weight_mse_g2": 2523.0823306689103,
+    "item_weight_pairs": 2377,
+    "item_weight_absolute_error_quantiles_g": {
+      "median": 16.0,
+      "p90": 79.0,
+      "p99": 188.47999999999956,
+      "max": 381.0
+    },
+    "dish_mae": {
+      "total_weight_g": 57.08647342995169,
+      "total_calories_kcal": 96.8157004830918,
+      "protein_g": 7.345410628019324,
+      "fat_g": 6.828019323671498,
+      "carbohydrate_g": 6.147584541062802
+    },
+    "dish_mse": {
+      "total_weight_g": 7402.90922705314,
+      "total_calories_kcal": 21327.89625603865,
+      "protein_g": 148.43178743961352,
+      "fat_g": 113.4652657004831,
+      "carbohydrate_g": 95.11152173913042
+    },
+    "dish_absolute_error_quantiles": {
+      "total_weight_g": {
+        "median": 36.0,
+        "p90": 133.39999999999998,
+        "p99": 294.5300000000001,
+        "max": 530.0
+      },
+      "total_calories_kcal": {
+        "median": 63.74999999999999,
+        "p90": 230.07999999999998,
+        "p99": 542.134,
+        "max": 762.3
+      },
+      "protein_g": {
+        "median": 3.799999999999998,
+        "p90": 18.269999999999996,
+        "p99": 52.541000000000025,
+        "max": 63.900000000000006
+      },
+      "fat_g": {
+        "median": 4.2,
+        "p90": 17.4,
+        "p99": 32.373999999999995,
+        "max": 57.199999999999996
+      },
+      "carbohydrate_g": {
+        "median": 3.5,
+        "p90": 15.17,
+        "p99": 36.02800000000002,
+        "max": 56.39999999999999
+      }
+    },
+    "samples": 414,
+    "BLEU-1": 0.6181985135198704,
+    "BLEU-2": 0.4887955505961076,
+    "BLEU-3": 0.40930805781400276,
+    "BLEU-4": 0.3329367929135958,
+    "METEOR": 0.40902693125876105,
+    "ROUGE-L": 0.6499342498620714,
+    "CIDEr-D": 0.49180256230326536
+  }
+}

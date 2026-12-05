@@ -1,0 +1,43 @@
+seed: 20261201
+device: auto
+paths:
+  annotations_dir: data/external/food500_cap/annotations
+  images_dir: data/external/food500_cap/images
+  processed_dir: data/processed/food500_cap
+  weights_cache_dir: data/cache/torch
+  checkpoint_dir: checkpoints/a2_food500_8gb
+  output_dir: outputs/a2_food500_8gb
+data:
+  image_size: 224
+  max_caption_length: 40
+  num_workers: 2
+model:
+  name: a2_cnn_grid_attention_gru
+  pretrained: true
+  backbone_name: resnet50
+  embedding_dim: 512
+  hidden_dim: 512
+  attention_dim: 512
+  num_heads: 8
+  dropout: 0.3
+  unfreeze_layers: [layer4]
+training:
+  epochs: 30
+  batch_size: 32
+  grad_accum_steps: 1
+  decoder_lr: 0.0003
+  encoder_lr: 0.00002
+  weight_decay: 0.01
+  warmup_epochs: 1
+  freeze_encoder_epochs: 1
+  amp: true
+  amp_dtype: float16
+  grad_clip_norm: 1.0
+  label_smoothing: 0.0
+  max_train_samples: null
+  max_val_samples: null
+evaluation:
+  java_home: tools/jre
+decoding:
+  beam_size: 3
+  length_penalty: 0.7

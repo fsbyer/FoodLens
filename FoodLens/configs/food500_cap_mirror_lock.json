@@ -1,0 +1,16 @@
+{
+  "repository": "advancedcv/Food500Cap_train",
+  "repository_revision": "e7bf088113692e08cfdc341c3d54eb79776f78bd",
+  "converted_ref": "refs/convert/parquet/default",
+  "split": "train",
+  "rows": 19877,
+  "shards": [
+    {"name": "0000.parquet", "rows": 2840, "bytes": 398671932, "sha256": "10e47c329b4a954ebde796d07173eb8cbf6098d3715b3a6b77422b70111a0959"},
+    {"name": "0001.parquet", "rows": 2840, "bytes": 371213090, "sha256": "29ff97e81b5584250f555659db2a0a954b55576a92734bb911a1ef5640fcefce"},
+    {"name": "0002.parquet", "rows": 2840, "bytes": 337164267, "sha256": "7de7ef2ffd6d5a963ea5e5f59ac9c6b681c73dcc1a5e377e4caa102ee4e2a7bb"},
+    {"name": "0003.parquet", "rows": 2840, "bytes": 357588680, "sha256": "03720ab5a156a042f8085a54fef5cda0f86f522333262d424295aac6cff34842"},
+    {"name": "0004.parquet", "rows": 2839, "bytes": 290355411, "sha256": "544472c07ab3d0d0451609a3fa891a21eca77e0e9c3412b9d748f67a0e7a996b"},
+    {"name": "0005.parquet", "rows": 2839, "bytes": 317263588, "sha256": "e1e3998d6ce2cfe834331dbd01ccbe5e392c0f763219639abff67f8054c7e02b"},
+    {"name": "0006.parquet", "rows": 2839, "bytes": 339052599, "sha256": "966fabeb7b6349b77cfb71d39c273bfd541f0a538e0478226bd21cc7b62902d3"}
+  ]
+}

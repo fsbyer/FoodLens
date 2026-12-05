@@ -1,0 +1,193 @@
+{
+  "split": "val",
+  "samples": 414,
+  "test_split_read": false,
+  "all_models_pass_validation_regression": null,
+  "B4-Base_note": "The historical saved B4-Base file used threshold 0.2; the frozen test threshold is 0.15. Replay at 0.2 checks the prior protocol. Near-cutoff class decisions and small FP32 numeric differences are reported within explicit tolerances; the current .15 validation metrics are scored separately.",
+  "models": {
+    "B1-Free": {
+      "samples": 414,
+      "passed": true,
+      "exact_prediction_mismatches": 0,
+      "mismatch_id_examples": [],
+      "metrics_match_with_1e-12_tolerance": true,
+      "metric_deltas_new_minus_reference": {
+        "BLEU-1": 0.0,
+        "BLEU-2": 0.0,
+        "BLEU-3": 0.0,
+        "BLEU-4": 0.0,
+        "METEOR": 0.0,
+        "ROUGE-L": 0.0,
+        "CIDEr-D": 0.0,
+        "ingredient_precision": 0.0,
+        "ingredient_recall": 0.0,
+        "ingredient_f1": 0.0,
+        "item_weight_mae_g": 0.0,
+        "item_weight_mse_g2": 0.0,
+        "json_valid_rate": 0.0,
+        "schema_compliance_rate": 0.0,
+        "total_weight_g_mae": 0.0,
+        "total_weight_g_mse": 0.0,
+        "total_calories_kcal_mae": 0.0,
+        "total_calories_kcal_mse": 0.0,
+        "protein_g_mae": 0.0,
+        "protein_g_mse": 0.0,
+        "fat_g_mae": 0.0,
+        "fat_g_mse": 0.0,
+        "carbohydrate_g_mae": 0.0,
+        "carbohydrate_g_mse": 0.0,
+        "quality_weighted_recall": 0.0,
+        "fixed_item_weight_mae_g": 0.0,
+        "fixed_item_weight_mse_g2": 0.0,
+        "union_item_weight_mae_g": 0.0,
+        "union_item_weight_mse_g2": 0.0
+      }
+    },
+    "B1-Numeric": {
+      "samples": 414,
+      "passed": true,
+      "exact_prediction_mismatches": 0,
+      "mismatch_id_examples": [],
+      "metrics_match_with_1e-12_tolerance": true,
+      "metric_deltas_new_minus_reference": {
+        "BLEU-1": 0.0,
+        "BLEU-2": 0.0,
+        "BLEU-3": 0.0,
+        "BLEU-4": 0.0,
+        "METEOR": 0.0,
+        "ROUGE-L": 0.0,
+        "CIDEr-D": 0.0,
+        "ingredient_precision": 0.0,
+        "ingredient_recall": 0.0,
+        "ingredient_f1": 0.0,
+        "item_weight_mae_g": 0.0,
+        "item_weight_mse_g2": 0.0,
+        "json_valid_rate": 0.0,
+        "schema_compliance_rate": 0.0,
+        "total_weight_g_mae": 0.0,
+        "total_weight_g_mse": 0.0,
+        "total_calories_kcal_mae": 0.0,
+        "total_calories_kcal_mse": 0.0,
+        "protein_g_mae": 0.0,
+        "protein_g_mse": 0.0,
+        "fat_g_mae": 0.0,
+        "fat_g_mse": 0.0,
+        "carbohydrate_g_mae": 0.0,
+        "carbohydrate_g_mse": 0.0,
+        "quality_weighted_recall": 0.0,
+        "fixed_item_weight_mae_g": 0.0,
+        "fixed_item_weight_mse_g2": 0.0,
+        "union_item_weight_mae_g": 0.0,
+        "union_item_weight_mse_g2": 0.0
+      }
+    },
+    "B4-Base": {
+      "samples": 414,
+      "passed": null,
+      "historical_threshold_replay": 0.2,
+      "new_frozen_threshold": 0.15,
+      "ingredient_name_mismatch_count_at_historical_threshold": 6,
+      "all_name_mismatches_are_within_0.001_of_threshold": true,
+      "borderline_probabilities_by_dish": {
+        "dish_1561576618": {
+          "squash": 0.19926337897777557
+        },
+        "dish_1561577219": {
+          "wheat berry": 0.20023055374622345
+        },
+        "dish_1562788816": {
+          "beef": 0.19997188448905945
+        },
+        "dish_1563898786": {
+          "scrambled eggs": 0.2003765106201172
+        },
+        "dish_1560888930": {
+          "fish": 0.20003291964530945
+        },
+        "dish_1561749348": {
+          "fish": 0.19967696070671082
+        }
+      },
+      "max_matched_item_weight_rounding_delta_g": 0.9000000000000057,
+      "max_dish_field_rounding_delta": {
+        "total_weight_g": 1.599999999999966,
+        "total_calories_kcal": 7.199999999999932,
+        "protein_g": 0.5,
+        "fat_g": 0.6000000000000014,
+        "carbohydrate_g": 0.29999999999999716
+      },
+      "replay_metric_deltas_new_minus_reference": {
+        "BLEU-1": 0.0003050716813955967,
+        "BLEU-2": 0.0003737436124322535,
+        "BLEU-3": 0.0003277368004989678,
+        "BLEU-4": 0.00024272779618345064,
+        "METEOR": 0.00019285082703107692,
+        "ROUGE-L": 0.00022289662186636416,
+        "CIDEr-D": -0.0005420143425476781,
+        "ingredient_precision": 0.0004967709885742577,
+        "ingredient_recall": 0.0005627462014631268,
+        "ingredient_f1": 0.0005277044854881674,
+        "item_weight_mae_g": -0.06306113800437885,
+        "item_weight_mse_g2": -12.911680491020434,
+        "json_valid_rate": 0.0,
+        "schema_compliance_rate": 0.0,
+        "total_weight_g_mae": -0.007246376811593791,
+        "total_weight_g_mse": 0.7185990338157353,
+        "total_calories_kcal_mae": -0.010386473429946363,
+        "total_calories_kcal_mse": -7.9855797101445205,
+        "protein_g_mae": 0.0004830917874407703,
+        "protein_g_mse": -0.10811594202897368,
+        "fat_g_mae": 0.0009661835748797643,
+        "fat_g_mse": 0.03362318840579803,
+        "carbohydrate_g_mae": 0.00048309178743899395,
+        "carbohydrate_g_mse": -0.02251207729467808,
+        "quality_weighted_recall": 0.0012217057462075576,
+        "fixed_item_weight_mae_g": -0.003750884642604202,
+        "fixed_item_weight_mse_g2": -0.6944407520231266,
+        "union_item_weight_mae_g": -0.06306113800437885,
+        "union_item_weight_mse_g2": -12.911680491020434
+      },
+      "assessment": "Reviewed and documented; no tolerance-based pass/fail applied."
+    },
+    "B4-ClassWeighted": {
+      "samples": 414,
+      "passed": true,
+      "exact_prediction_mismatches": 0,
+      "mismatch_id_examples": [],
+      "metrics_match_with_1e-12_tolerance": true,
+      "metric_deltas_new_minus_reference": {
+        "BLEU-1": 0.0,
+        "BLEU-2": 0.0,
+        "BLEU-3": 0.0,
+        "BLEU-4": 0.0,
+        "METEOR": 0.0,
+        "ROUGE-L": 0.0,
+        "CIDEr-D": 0.0,
+        "ingredient_precision": 0.0,
+        "ingredient_recall": 0.0,
+        "ingredient_f1": 0.0,
+        "item_weight_mae_g": 0.0,
+        "item_weight_mse_g2": 0.0,
+        "json_valid_rate": 0.0,
+        "schema_compliance_rate": 0.0,
+        "total_weight_g_mae": 0.0,
+        "total_weight_g_mse": 0.0,
+        "total_calories_kcal_mae": 0.0,
+        "total_calories_kcal_mse": 0.0,
+        "protein_g_mae": 0.0,
+        "protein_g_mse": 0.0,
+        "fat_g_mae": 0.0,
+        "fat_g_mse": 0.0,
+        "carbohydrate_g_mae": 0.0,
+        "carbohydrate_g_mse": 0.0,
+        "quality_weighted_recall": 0.0,
+        "fixed_item_weight_mae_g": 0.0,
+        "fixed_item_weight_mse_g2": 0.0,
+        "union_item_weight_mae_g": 0.0,
+        "union_item_weight_mse_g2": 0.0
+      }
+    }
+  },
+  "unchanged_protocol_models_replay_exactly": true,
+  "assessment": "B1-Free, B1-Numeric, and B4-ClassWeighted reproduce exactly. B4-Base has a historical threshold change (.2 to frozen .15) and small non-bitwise numeric differences; the .2 replay metric deltas are recorded without a tolerance-based pass/fail."
+}

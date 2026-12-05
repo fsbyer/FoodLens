@@ -1,0 +1,46 @@
+{
+  "model": "A2-HR-320",
+  "split": "validation",
+  "epochs_completed": 30,
+  "best_epoch": 27,
+  "best_metrics": {
+    "BLEU-1": 0.3567314527155734,
+    "BLEU-2": 0.19735109299361203,
+    "BLEU-3": 0.11887888403101954,
+    "BLEU-4": 0.07260950464697413,
+    "METEOR": 0.13568690470573203,
+    "ROUGE-L": 0.29764942069118955,
+    "CIDEr-D": 0.5895488291231333
+  },
+  "baseline": "A2-Base",
+  "baseline_best_epoch": 21,
+  "baseline_metrics": {
+    "BLEU-1": 0.3479374353688648,
+    "BLEU-2": 0.18728530329660875,
+    "BLEU-3": 0.11004237938724366,
+    "BLEU-4": 0.06616760298956934,
+    "METEOR": 0.1300947079334185,
+    "ROUGE-L": 0.2931781678457117,
+    "CIDEr-D": 0.549048675057134
+  },
+  "absolute_delta_vs_base": {
+    "BLEU-1": 0.008794017346708594,
+    "BLEU-2": 0.01006578969700328,
+    "BLEU-3": 0.008836504643775875,
+    "BLEU-4": 0.006441901657404797,
+    "METEOR": 0.005592196772313512,
+    "ROUGE-L": 0.0044712528454778355,
+    "CIDEr-D": 0.04050015406599938
+  },
+  "training_seconds_sum": 3950.9946536999996,
+  "mean_seconds_per_epoch": 131.69982179,
+  "peak_allocated_gb": 0.894166528,
+  "peak_reserved_gb": 1.000341504,
+  "batch_size": 16,
+  "grad_accum_steps": 2,
+  "effective_batch_size": 32,
+  "image_size": 320,
+  "unfreeze_layers": [
+    "layer4"
+  ]
+}

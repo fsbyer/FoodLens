@@ -1,0 +1,10 @@
+{
+  "repository": "advancedcv/Food500Cap",
+  "repository_revision": "1b2e0cb098ef3d58584f80bde015207c5a3d00c7",
+  "split": "test",
+  "rows": 4938,
+  "shards": [
+    {"name": "test-00000-of-00002-032e07b311d1db77.parquet", "rows": 2469, "bytes": 295757170, "sha256": "4dd72492866388f1937d7a0f8e202a82b7f93188507aa5cfd47a48d070f4a3a5"},
+    {"name": "test-00001-of-00002-d55c6542fe70f451.parquet", "rows": 2469, "bytes": 293856844, "sha256": "4ca6368721c84e2516d07c9477ce4ed88969241a3a22a3132908b955ce74d2fa"}
+  ]
+}

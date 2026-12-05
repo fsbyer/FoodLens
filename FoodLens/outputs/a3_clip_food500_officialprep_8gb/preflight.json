@@ -1,0 +1,55 @@
+{
+  "config": "FoodLens\\configs\\a3_clip_food500_officialprep_8gb.yaml",
+  "split_used_for_gradient_check": "train",
+  "validation_image_for_preprocess_check": "Mongolian_beef/Mongolian_beef_0034.jpg",
+  "validation_image_source_size": [
+    575,
+    575
+  ],
+  "validation_tensor_shape": [
+    3,
+    224,
+    224
+  ],
+  "official_eval_transform_exact_match": true,
+  "open_clip": {
+    "version": "2.32.0",
+    "model": "ViT-B-16-quickgelu",
+    "pretrained_tag": "openai",
+    "image_size": 224,
+    "interpolation": "bicubic",
+    "resize_mode": "shortest",
+    "mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ]
+  },
+  "train_transform": "RandomResizedCrop(224, scale=(0.9,1.0), ratio=(0.75,1.3333), bicubic, antialias=True) -> RGB -> ToTensor -> CLIP Normalize",
+  "eval_transform": "Resize(shortest side=224, bicubic, antialias=True) -> CenterCrop(224) -> RGB -> ToTensor -> CLIP Normalize",
+  "device": "cuda",
+  "train_sample": "Buttercream/Buttercream_0002.jpg",
+  "encoder_memory_shape": [
+    1,
+    196,
+    512
+  ],
+  "grid_shape": [
+    14,
+    14
+  ],
+  "encoder_memory_finite": true,
+  "frozen_encoder_no_grad": true,
+  "frozen_phase_decoder_grad_finite": true,
+  "unfrozen_last_layer_encoder_grad_finite": true,
+  "frozen_phase_loss": 8.733176231384277,
+  "unfrozen_phase_loss": 8.655213356018066,
+  "total_parameters": 108119909,
+  "peak_cuda_allocated_gb": 0.60995584,
+  "scope": "One train-image forward/backward and one validation-image preprocessing check; no optimizer step or test data."
+}

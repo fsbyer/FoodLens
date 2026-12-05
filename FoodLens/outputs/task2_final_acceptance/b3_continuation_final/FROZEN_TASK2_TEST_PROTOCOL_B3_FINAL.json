@@ -1,0 +1,157 @@
+{
+  "protocol_version": 2,
+  "purpose": "Nutrition5k-student final test evaluation after B3 continuation and validation-only calibration freeze",
+  "status": "frozen candidates; test not run",
+  "test_split_read_during_this_phase": false,
+  "planned_sample_count": 506,
+  "planned_sample_count_verified": false,
+  "shared_metrics": {
+    "text": [
+      "BLEU-1",
+      "BLEU-2",
+      "BLEU-3",
+      "BLEU-4",
+      "METEOR",
+      "ROUGE-L",
+      "CIDEr-D"
+    ],
+    "structure": [
+      "JSON valid rate",
+      "Schema compliance rate"
+    ],
+    "ingredients": [
+      "precision",
+      "recall",
+      "F1",
+      "mass-weighted recall"
+    ],
+    "item_mass": [
+      "union MAE",
+      "union MSE",
+      "fixed-denominator MAE",
+      "fixed-denominator MSE",
+      "FN mass",
+      "FP mass",
+      "matched-item absolute error"
+    ],
+    "dish_fields": [
+      "MAE",
+      "MSE",
+      "PMAE"
+    ],
+    "runtime": [
+      "inference time",
+      "samples per second"
+    ],
+    "matching": "exact ingredient names; aggregate duplicate names; missing/extra ingredients contribute errors; same sample IDs for every model",
+    "text_protocol": "canonical JSON serialization and shared COCO-caption PTB tokenizer"
+  },
+  "models": {
+    "B1": {
+      "checkpoint": "checkpoints/b1_nutrition5k_student_continue30/best.pt",
+      "config": "configs/b1_nutrition5k_student_continue30.yaml",
+      "tokenizer": "data/processed/nutrition5k_student/b1_json_tokenizer.json",
+      "decoding": "greedy, train-stat numeric constrained",
+      "constraint_source": "training split only"
+    },
+    "B2": {
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "adapter": null,
+      "precision": "BF16",
+      "decoding": {
+        "do_sample": false,
+        "max_new_tokens": 256
+      },
+      "image_processor": {
+        "min_pixels": 200704,
+        "max_pixels": 401408
+      }
+    },
+    "B3": {
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+      "precision": "BF16",
+      "decoding": {
+        "do_sample": false,
+        "max_new_tokens": 256
+      },
+      "image_processor": {
+        "min_pixels": 200704,
+        "max_pixels": 401408
+      },
+      "dish_only_calibration": {
+        "fit_source": "E4 validation predictions; five-fold OOF diagnostic followed by aggregate fit on all 414 validation predictions",
+        "config": "outputs/task2_final_acceptance/b3_continuation_final/e4_calibration/b3_dish_numeric_calibration.json",
+        "scales": {
+          "total_weight_g": 1.1984667964566385,
+          "total_calories_kcal": 1.363285061738007,
+          "protein_g": 1.3219268490001015,
+          "fat_g": 1.6607305691144159,
+          "carbohydrate_g": 1.199549965725866
+        },
+        "source_checkpoint": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+        "item_weights_changed": false,
+        "test_split_used_for_fit": false,
+        "retained_as_secondary_frozen_variant": true
+      },
+      "adapter_sha256": "b3f7dddb9900b7d4f1e3ac94bd769ff473c774bf3ca4d5a4fbff308c3683e337",
+      "adapter_config_sha256": "0b7ab24e7656e87efe7bfd046825ea75059733889b4dfc0936b61772db516120",
+      "local_downloaded_adapter": "cloud_results/FoodLens_B3_Continue2_Stable_Results/outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+      "checkpoint_selection": {
+        "candidate_pool": [
+          "Epoch 3",
+          "continuation Epoch 1 (E4)",
+          "continuation Epoch 2 (E5)"
+        ],
+        "rule": {
+          "hard_gate": "JSON valid rate and schema compliance must both be 100%",
+          "pareto_dimensions": [
+            "ingredient_f1 (higher)",
+            "fixed_item_weight_mae_g (lower)",
+            "fixed_item_weight_mse_g2 and five dish-level MSEs (lower)"
+          ],
+          "tie_break_score": "geometric mean of eight ratios against Epoch3 BF16: ingredient F1, fixed-axis item-weight MAE, and six numeric MSEs; CIDEr-D is reported but is not a selector",
+          "candidate_pool": "Epoch3 BF16 baseline plus all provided continuation BF16 predictions"
+        },
+        "selected": "B3-Continue2-Stable-E1",
+        "equal_weight_geometric_score": 1.0302317786855888,
+        "validation_samples": 414,
+        "test_used_for_selection": false
+      },
+      "official_test_variants": {
+        "primary_raw": {
+          "name": "B3-E4-BF16-raw",
+          "item_weights_changed": false,
+          "dish_numeric_calibration": false
+        },
+        "secondary_calibrated": {
+          "name": "B3-E4-BF16-dish-calibrated",
+          "item_weights_changed": false,
+          "dish_numeric_calibration": true,
+          "calibration_file": "outputs/task2_final_acceptance/b3_continuation_final/e4_calibration/b3_dish_numeric_calibration.json",
+          "calibration_method": "5-fold OOF diagnostic, then aggregate target_sum/prediction_sum fit on all 414 validation predictions for frozen test inference",
+          "scales": {
+            "total_weight_g": 1.1984667964566385,
+            "total_calories_kcal": 1.363285061738007,
+            "protein_g": 1.3219268490001015,
+            "fat_g": 1.6607305691144159,
+            "carbohydrate_g": 1.199549965725866
+          }
+        }
+      }
+    },
+    "B4": {
+      "checkpoint": "checkpoints/b4_nutrition5k_student_pos_weight_raw/best.pt",
+      "config": "configs/b4_nutrition5k_student_pos_weight_raw.yaml",
+      "ingredient_vocab": "data/processed/nutrition5k_student/ingredient_vocab.json",
+      "target_stats": "data/processed/nutrition5k_student/b4_target_stats.json",
+      "input_size": 224,
+      "ingredient_threshold": 0.4,
+      "threshold_rule": "selected on validation set by micro F1, tie nearest 0.5"
+    }
+  },
+  "test_selection_or_tuning": false,
+  "known_runner_gap": "B1 and B4 current analysis scripts are validation-only; add split=test inference with a confirmation guard and a shared prediction aggregator before execution. B4 must use frozen threshold 0.4 without a test threshold scan. B2 runner already has a gated --split test --allow-test option.",
+  "b3_test_variants_are_preregistered": true,
+  "test_evaluation_note": "Report both frozen B3-E4 raw and dish-calibrated outputs on the same 506 examples; do not choose between them from test results."
+}

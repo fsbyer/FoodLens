@@ -1,0 +1,20 @@
+# Cloud only. Install transformers/PEFT/bitsandbytes on the rented GPU host, not locally.
+model_id: Qwen/Qwen3-VL-8B-Instruct
+data_dir: data/cloud_qwen3vl
+image_root: ..
+output_dir: outputs/qwen3vl_qlora
+resume:
+epochs: 3
+learning_rate: 0.0001
+weight_decay: 0.01
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+grad_accum_steps: 16
+warmup_ratio: 0.03
+grad_clip: 1.0
+# AutoDL single A100-PCIe 40GB; cap dynamic resolution to keep attention memory predictable.
+min_pixels: 200704
+max_pixels: 401408
+max_new_tokens: 256
+seed: 20261202

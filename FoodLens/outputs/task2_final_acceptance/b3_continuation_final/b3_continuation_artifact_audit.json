@@ -1,0 +1,499 @@
+{
+  "split": "fixed 414-dish validation only; no test split read",
+  "config": {
+    "config": "configs/qwen3vl_qlora_continue2_stable.yaml",
+    "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+    "data_dir": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/data/cloud_qwen3vl",
+    "image_root": "/root/autodl-tmp/B2_B3_AutoDL",
+    "output_dir": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/outputs/qwen3vl_qlora_continue2_stable",
+    "resume": null,
+    "initial_adapter": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/outputs/qwen3vl_qlora/epoch_03",
+    "skip_training_validation": true,
+    "epochs": 2,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "grad_accum_steps": 16,
+    "warmup_ratio": 0.03,
+    "grad_clip": 1.0,
+    "min_pixels": 200704,
+    "max_pixels": 401408,
+    "max_new_tokens": 256,
+    "seed": 20261202,
+    "max_nonfinite_events_per_epoch": 3
+  },
+  "predictions": {
+    "E3": {
+      "prediction_file": "cloud_results\\FoodLens_B2_B3_Results\\outputs\\qwen3vl_inference\\b3_epoch03_bf16\\val\\predictions.jsonl",
+      "samples": 414,
+      "unique_ids": 414,
+      "targets_match_manifest": true,
+      "run_metadata": {
+        "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+        "adapter": "outputs/qwen3vl_qlora/epoch_03",
+        "quantized": false,
+        "split": "val",
+        "samples": 414,
+        "decoding": {
+          "do_sample": false,
+          "max_new_tokens": 256
+        },
+        "metrics": {
+          "json_valid_rate": 1.0,
+          "schema_compliance_rate": 1.0,
+          "ingredient_precision": 0.6060393258426966,
+          "ingredient_recall": 0.48564997186268993,
+          "ingredient_f1": 0.5392064979693846,
+          "item_weight_mae_g": 31.454875962360994,
+          "item_weight_mse_g2": 2575.937232677502,
+          "item_weight_pairs": 2338,
+          "item_weight_absolute_error_quantiles_g": {
+            "median": 16.0,
+            "p90": 79.0,
+            "p99": 188.26000000000022,
+            "max": 454.0
+          },
+          "dish_mae": {
+            "total_weight_g": 59.7231884057971,
+            "total_calories_kcal": 99.47705314009661,
+            "protein_g": 7.545893719806763,
+            "fat_g": 6.95024154589372,
+            "carbohydrate_g": 6.116183574879227
+          },
+          "dish_mse": {
+            "total_weight_g": 8287.506521739131,
+            "total_calories_kcal": 22635.752826086955,
+            "protein_g": 163.67502415458935,
+            "fat_g": 117.31840579710145,
+            "carbohydrate_g": 93.1266425120773
+          },
+          "dish_absolute_error_quantiles": {
+            "total_weight_g": {
+              "median": 35.5,
+              "p90": 129.7,
+              "p99": 321.48,
+              "max": 597.0
+            },
+            "total_calories_kcal": {
+              "median": 66.15,
+              "p90": 241.26999999999995,
+              "p99": 543.0300000000001,
+              "max": 824.3
+            },
+            "protein_g": {
+              "median": 4.100000000000001,
+              "p90": 18.200000000000003,
+              "p99": 56.540000000000006,
+              "max": 72.9
+            },
+            "fat_g": {
+              "median": 4.100000000000001,
+              "p90": 18.069999999999997,
+              "p99": 35.67100000000001,
+              "max": 56.8
+            },
+            "carbohydrate_g": {
+              "median": 3.450000000000001,
+              "p90": 15.419999999999995,
+              "p99": 35.446000000000026,
+              "max": 52.599999999999994
+            }
+          },
+          "samples": 414,
+          "BLEU-1": 0.6123198437156806,
+          "BLEU-2": 0.48478404696604666,
+          "BLEU-3": 0.4068695120943144,
+          "BLEU-4": 0.331993074203236,
+          "METEOR": 0.40603631038651006,
+          "ROUGE-L": 0.6482442840566418,
+          "CIDEr-D": 0.4739998276857105
+        }
+      },
+      "saved_metrics_samples": 414,
+      "json_valid_rate": 1.0,
+      "schema_compliance_rate": 1.0,
+      "legacy_metadata_fields_missing": [
+        "inference_dtype",
+        "preprocessing",
+        "evaluation_batch_size"
+      ]
+    },
+    "E4": {
+      "prediction_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_inference\\b3_continue2_stable_epoch01_bf16\\val\\predictions.jsonl",
+      "samples": 414,
+      "unique_ids": 414,
+      "targets_match_manifest": true,
+      "run_metadata": {
+        "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+        "adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+        "quantized": false,
+        "split": "val",
+        "samples": 414,
+        "inference_dtype": "bfloat16",
+        "preprocessing": {
+          "min_pixels": 200704,
+          "max_pixels": 401408
+        },
+        "evaluation_batch_size": 4,
+        "decoding": {
+          "do_sample": false,
+          "max_new_tokens": 256
+        },
+        "metrics": {
+          "json_valid_rate": 1.0,
+          "schema_compliance_rate": 1.0,
+          "ingredient_precision": 0.5844875346260388,
+          "ingredient_recall": 0.47495779403489025,
+          "ingredient_f1": 0.5240608506674945,
+          "item_weight_mae_g": 31.56003365586874,
+          "item_weight_mse_g2": 2523.0823306689103,
+          "item_weight_pairs": 2377,
+          "item_weight_absolute_error_quantiles_g": {
+            "median": 16.0,
+            "p90": 79.0,
+            "p99": 188.47999999999956,
+            "max": 381.0
+          },
+          "dish_mae": {
+            "total_weight_g": 57.08647342995169,
+            "total_calories_kcal": 96.8157004830918,
+            "protein_g": 7.345410628019324,
+            "fat_g": 6.828019323671498,
+            "carbohydrate_g": 6.147584541062802
+          },
+          "dish_mse": {
+            "total_weight_g": 7402.90922705314,
+            "total_calories_kcal": 21327.89625603865,
+            "protein_g": 148.43178743961352,
+            "fat_g": 113.4652657004831,
+            "carbohydrate_g": 95.11152173913042
+          },
+          "dish_absolute_error_quantiles": {
+            "total_weight_g": {
+              "median": 36.0,
+              "p90": 133.39999999999998,
+              "p99": 294.5300000000001,
+              "max": 530.0
+            },
+            "total_calories_kcal": {
+              "median": 63.74999999999999,
+              "p90": 230.07999999999998,
+              "p99": 542.134,
+              "max": 762.3
+            },
+            "protein_g": {
+              "median": 3.799999999999998,
+              "p90": 18.269999999999996,
+              "p99": 52.541000000000025,
+              "max": 63.900000000000006
+            },
+            "fat_g": {
+              "median": 4.2,
+              "p90": 17.4,
+              "p99": 32.373999999999995,
+              "max": 57.199999999999996
+            },
+            "carbohydrate_g": {
+              "median": 3.5,
+              "p90": 15.17,
+              "p99": 36.02800000000002,
+              "max": 56.39999999999999
+            }
+          },
+          "samples": 414,
+          "BLEU-1": 0.6181985135198704,
+          "BLEU-2": 0.4887955505961076,
+          "BLEU-3": 0.40930805781400276,
+          "BLEU-4": 0.3329367929135958,
+          "METEOR": 0.40902693125876105,
+          "ROUGE-L": 0.6499342498620714,
+          "CIDEr-D": 0.49180256230326536
+        }
+      },
+      "saved_metrics_samples": 414,
+      "json_valid_rate": 1.0,
+      "schema_compliance_rate": 1.0,
+      "legacy_metadata_fields_missing": []
+    },
+    "E5": {
+      "prediction_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_inference\\b3_continue2_stable_epoch02_bf16\\val\\predictions.jsonl",
+      "samples": 414,
+      "unique_ids": 414,
+      "targets_match_manifest": true,
+      "run_metadata": {
+        "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+        "adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_02",
+        "quantized": false,
+        "split": "val",
+        "samples": 414,
+        "inference_dtype": "bfloat16",
+        "preprocessing": {
+          "min_pixels": 200704,
+          "max_pixels": 401408
+        },
+        "evaluation_batch_size": 4,
+        "decoding": {
+          "do_sample": false,
+          "max_new_tokens": 256
+        },
+        "metrics": {
+          "json_valid_rate": 1.0,
+          "schema_compliance_rate": 1.0,
+          "ingredient_precision": 0.5858725761772853,
+          "ingredient_recall": 0.47608328643781656,
+          "ingredient_f1": 0.5253027010245266,
+          "item_weight_mae_g": 31.573221052631578,
+          "item_weight_mse_g2": 2542.3316463157894,
+          "item_weight_pairs": 2375,
+          "item_weight_absolute_error_quantiles_g": {
+            "median": 16.099999999999994,
+            "p90": 79.96,
+            "p99": 186.66999999999894,
+            "max": 370.0
+          },
+          "dish_mae": {
+            "total_weight_g": 59.46763285024154,
+            "total_calories_kcal": 99.13115942028986,
+            "protein_g": 7.400241545893719,
+            "fat_g": 6.875603864734299,
+            "carbohydrate_g": 6.217391304347826
+          },
+          "dish_mse": {
+            "total_weight_g": 8150.359565217391,
+            "total_calories_kcal": 22115.13461352657,
+            "protein_g": 152.18920289855072,
+            "fat_g": 115.66881642512077,
+            "carbohydrate_g": 100.29806763285023
+          },
+          "dish_absolute_error_quantiles": {
+            "total_weight_g": {
+              "median": 37.5,
+              "p90": 141.0,
+              "p99": 315.7900000000001,
+              "max": 577.0
+            },
+            "total_calories_kcal": {
+              "median": 68.20000000000002,
+              "p90": 220.6599999999999,
+              "p99": 541.2640000000001,
+              "max": 803.3
+            },
+            "protein_g": {
+              "median": 3.6999999999999993,
+              "p90": 18.339999999999996,
+              "p99": 54.36800000000002,
+              "max": 72.9
+            },
+            "fat_g": {
+              "median": 4.35,
+              "p90": 17.269999999999996,
+              "p99": 32.760999999999996,
+              "max": 63.8
+            },
+            "carbohydrate_g": {
+              "median": 3.4000000000000004,
+              "p90": 15.509999999999998,
+              "p99": 35.74500000000001,
+              "max": 56.39999999999999
+            }
+          },
+          "samples": 414,
+          "BLEU-1": 0.6186370987576458,
+          "BLEU-2": 0.48880276440992587,
+          "BLEU-3": 0.4095002226805648,
+          "BLEU-4": 0.3333048737836105,
+          "METEOR": 0.4097002703982321,
+          "ROUGE-L": 0.649714250338645,
+          "CIDEr-D": 0.503381590091862
+        }
+      },
+      "saved_metrics_samples": 414,
+      "json_valid_rate": 1.0,
+      "schema_compliance_rate": 1.0,
+      "legacy_metadata_fields_missing": []
+    }
+  },
+  "checkpoints": {
+    "epoch_01": {
+      "adapter_config": {
+        "alora_invocation_tokens": null,
+        "alpha_pattern": {},
+        "arrow_config": null,
+        "astra_config": null,
+        "auto_mapping": null,
+        "base_model_name_or_path": "Qwen/Qwen3-VL-8B-Instruct",
+        "bias": "none",
+        "corda_config": null,
+        "ensure_weight_tying": false,
+        "eva_config": null,
+        "exclude_modules": null,
+        "fan_in_fan_out": false,
+        "inference_mode": true,
+        "init_lora_weights": true,
+        "kasa_config": null,
+        "layer_replication": null,
+        "layers_pattern": null,
+        "layers_to_transform": null,
+        "loftq_config": {},
+        "lora_alpha": 32,
+        "lora_bias": false,
+        "lora_dropout": 0.05,
+        "lora_ga_config": null,
+        "megatron_config": null,
+        "megatron_core": "megatron.core",
+        "modules_to_save": null,
+        "monteclora_config": null,
+        "peft_type": "LORA",
+        "peft_version": "0.22.0",
+        "qalora_group_size": 16,
+        "r": 16,
+        "rank_pattern": {},
+        "revision": null,
+        "target_modules": [
+          "up_proj",
+          "o_proj",
+          "v_proj",
+          "gate_proj",
+          "k_proj",
+          "down_proj",
+          "q_proj"
+        ],
+        "target_parameters": null,
+        "task_type": "CAUSAL_LM",
+        "trainable_token_indices": null,
+        "use_bdlora": null,
+        "use_dora": false,
+        "use_qalora": false,
+        "use_rslora": false,
+        "velora_config": null
+      },
+      "adapter_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_qlora_continue2_stable\\epoch_01\\adapter_model.safetensors",
+      "adapter_bytes": 174663096,
+      "adapter_sha256": "b3f7dddb9900b7d4f1e3ac94bd769ff473c774bf3ca4d5a4fbff308c3683e337",
+      "adapter_tensor_count": 504,
+      "adapter_weights_finite": true,
+      "trainer_state_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_qlora_continue2_stable\\epoch_01\\trainer_state.pt",
+      "trainer_state_bytes": 349621325,
+      "completed_epochs": 1,
+      "successful_updates": 147,
+      "scheduler_steps": 147,
+      "optimizer_state_finite": true,
+      "history_row": {
+        "epoch": 1,
+        "train_loss_per_example": 0.3238066428606267,
+        "epoch_seconds": 2842.4760549226776,
+        "learning_rate_start": 1.25e-06,
+        "learning_rate_max": 1e-05,
+        "learning_rate_end": 5.219621112039545e-06,
+        "successful_updates": 147,
+        "successful_updates_this_epoch": 147,
+        "scheduler_steps_completed": 147,
+        "nonfinite_events_this_epoch": 0,
+        "skipped_windows_this_epoch": 0,
+        "discarded_samples_this_epoch": 0,
+        "samples_used_for_updates_this_epoch": 2338,
+        "training_validation_skipped": true,
+        "selection_metric": "deferred_to_bf16_validation",
+        "selected_checkpoint": false
+      }
+    },
+    "epoch_02": {
+      "adapter_config": {
+        "alora_invocation_tokens": null,
+        "alpha_pattern": {},
+        "arrow_config": null,
+        "astra_config": null,
+        "auto_mapping": null,
+        "base_model_name_or_path": "Qwen/Qwen3-VL-8B-Instruct",
+        "bias": "none",
+        "corda_config": null,
+        "ensure_weight_tying": false,
+        "eva_config": null,
+        "exclude_modules": null,
+        "fan_in_fan_out": false,
+        "inference_mode": true,
+        "init_lora_weights": true,
+        "kasa_config": null,
+        "layer_replication": null,
+        "layers_pattern": null,
+        "layers_to_transform": null,
+        "loftq_config": {},
+        "lora_alpha": 32,
+        "lora_bias": false,
+        "lora_dropout": 0.05,
+        "lora_ga_config": null,
+        "megatron_config": null,
+        "megatron_core": "megatron.core",
+        "modules_to_save": null,
+        "monteclora_config": null,
+        "peft_type": "LORA",
+        "peft_version": "0.22.0",
+        "qalora_group_size": 16,
+        "r": 16,
+        "rank_pattern": {},
+        "revision": null,
+        "target_modules": [
+          "up_proj",
+          "o_proj",
+          "v_proj",
+          "gate_proj",
+          "k_proj",
+          "down_proj",
+          "q_proj"
+        ],
+        "target_parameters": null,
+        "task_type": "CAUSAL_LM",
+        "trainable_token_indices": null,
+        "use_bdlora": null,
+        "use_dora": false,
+        "use_qalora": false,
+        "use_rslora": false,
+        "velora_config": null
+      },
+      "adapter_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_qlora_continue2_stable\\epoch_02\\adapter_model.safetensors",
+      "adapter_bytes": 174663096,
+      "adapter_sha256": "ddcf61ed63cda1287e391bba8426f59c56693a5760fb67b87eedcfd82d102632",
+      "adapter_tensor_count": 504,
+      "adapter_weights_finite": true,
+      "trainer_state_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_qlora_continue2_stable\\epoch_02\\trainer_state.pt",
+      "trainer_state_bytes": 349621453,
+      "completed_epochs": 2,
+      "successful_updates": 294,
+      "scheduler_steps": 294,
+      "optimizer_state_finite": true,
+      "history_row": {
+        "epoch": 2,
+        "train_loss_per_example": 0.31069945603357335,
+        "epoch_seconds": 2869.883521444164,
+        "learning_rate_start": 5.219621112039545e-06,
+        "learning_rate_max": 5.219621112039545e-06,
+        "learning_rate_end": 0.0,
+        "successful_updates": 294,
+        "successful_updates_this_epoch": 147,
+        "scheduler_steps_completed": 294,
+        "nonfinite_events_this_epoch": 0,
+        "skipped_windows_this_epoch": 0,
+        "discarded_samples_this_epoch": 0,
+        "samples_used_for_updates_this_epoch": 2338,
+        "training_validation_skipped": true,
+        "selection_metric": "deferred_to_bf16_validation",
+        "selected_checkpoint": false
+      }
+    }
+  },
+  "training_history_rows": 2,
+  "nonfinite_events": [],
+  "selected_raw_checkpoint": "B3-Continue2-Stable-E1",
+  "selected_equal_weight_geometric_score": 1.0302317786855888,
+  "calibration_source_adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+  "calibration_decision": {
+    "retain": true,
+    "role": "secondary frozen dish-numeric inference variant; raw E4 remains the primary B3 output",
+    "reason": "OOF dish MSE improves in all five fields; PMAE improves in four of five aggregate fields and generalizes consistently for calories/protein/fat, while carbohydrate PMAE and all text metrics decline.",
+    "item_weights_changed": false,
+    "test_split_read": false
+  },
+  "test_split_read": false
+}

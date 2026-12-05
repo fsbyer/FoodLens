@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "source_split": "validation",
+  "source_samples": 414,
+  "method": "per-field multiplicative aggregate calibration: target_sum / predicted_sum",
+  "applies_to": [
+    "total_weight_g",
+    "total_calories_kcal",
+    "protein_g",
+    "fat_g",
+    "carbohydrate_g"
+  ],
+  "does_not_apply_to": [
+    "items[*].weight_g"
+  ],
+  "scales": {
+    "total_weight_g": 1.215705635815822,
+    "total_calories_kcal": 1.3914490027882518,
+    "protein_g": 1.3377619464832058,
+    "fat_g": 1.6960284853464827,
+    "carbohydrate_g": 1.2364750698903257
+  },
+  "crossfit_evidence_file": "b3_scale_calibration_diagnostic.json",
+  "fit_on_full_validation_after_5fold_oof_diagnostic": true,
+  "test_split_read": false
+}

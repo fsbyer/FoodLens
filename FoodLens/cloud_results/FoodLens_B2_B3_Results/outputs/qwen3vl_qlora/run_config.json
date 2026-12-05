@@ -1,0 +1,21 @@
+{
+  "config": "configs/qwen3vl_qlora_cloud.yaml",
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "data_dir": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/data/cloud_qwen3vl",
+  "image_root": "/root/autodl-tmp/B2_B3_AutoDL",
+  "output_dir": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/outputs/qwen3vl_qlora",
+  "resume": "/root/autodl-tmp/B2_B3_AutoDL/FoodLens/outputs/qwen3vl_qlora/epoch_02",
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "grad_accum_steps": 16,
+  "warmup_ratio": 0.03,
+  "grad_clip": 1.0,
+  "min_pixels": 200704,
+  "max_pixels": 401408,
+  "max_new_tokens": 256,
+  "seed": 20261202
+}

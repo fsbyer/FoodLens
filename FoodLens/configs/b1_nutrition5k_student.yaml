@@ -1,0 +1,44 @@
+seed: 20261201
+device: auto
+paths:
+  annotations_dir: ../annotations
+  image_root: ..
+  processed_dir: data/processed/nutrition5k_student
+  weights_cache_dir: data/cache/torch
+  tokenizer: data/processed/nutrition5k_student/b1_json_tokenizer.json
+  a3_init_checkpoint: checkpoints/a3_food500_8gb/best.pt
+  checkpoint_dir: checkpoints/b1_nutrition5k_student
+  output_dir: outputs/b1_nutrition5k_student
+data:
+  image_size: 224
+  max_sequence_length: 256
+  num_workers: 2
+model:
+  backbone_name: vit_b_16
+  pretrained: true
+  d_model: 512
+  num_heads: 8
+  decoder_layers: 4
+  feedforward_dim: 2048
+  dropout: 0.1
+  unfreeze_layers: [layers.11]
+training:
+  epochs: 15
+  batch_size: 2
+  grad_accum_steps: 16
+  decoder_lr: 0.0003
+  encoder_lr: 0.00001
+  weight_decay: 0.01
+  warmup_epochs: 1
+  freeze_encoder_epochs: 1
+  amp: true
+  amp_dtype: float16
+  grad_clip_norm: 1.0
+  max_train_samples: null
+  max_val_samples: null
+  # Best checkpoint: minimum teacher-forced validation token CE; stop after 4 stale epochs.
+  early_stopping_patience: 4
+  early_stopping_min_delta: 0.001
+decoding:
+  beam_size: 3
+  length_penalty: 0.7

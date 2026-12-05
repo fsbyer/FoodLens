@@ -1,0 +1,33 @@
+{
+  "checkpoint": "FoodLens\\checkpoints\\b4_nutrition5k_student\\best.pt",
+  "split": "train",
+  "train_examples": [
+    "dish_1559149615",
+    "dish_1559149650",
+    "dish_1559149688",
+    "dish_1559149719",
+    "dish_1559158263",
+    "dish_1559158354",
+    "dish_1559158425",
+    "dish_1568649312"
+  ],
+  "batch_size": 8,
+  "classification_loss_kind": "bce",
+  "loss_components": {
+    "total": 0.11479760706424713,
+    "ingredient": 0.01958249695599079,
+    "item_mass": 0.02123931050300598,
+    "dish": 0.07397580146789551
+  },
+  "lambda_weighted_encoder_layer11_gradient_norms": {
+    "ingredient": 0.11701621860265732,
+    "item_mass": 1.0800590515136719,
+    "dish": 0.8677027821540833
+  },
+  "pairwise_cosines": {
+    "ingredient_vs_item_mass": -0.052381061017513275,
+    "ingredient_vs_dish": -0.05529692769050598,
+    "item_mass_vs_dish": -0.03907429426908493
+  },
+  "note": "Single deterministic evaluation-transform train batch; diagnostic only, not a model-selection metric."
+}

@@ -1,0 +1,8 @@
+{
+  "model": "timm/vit_base_patch16_clip_224.openai",
+  "source": "OpenCLIP ViT-B-16-quickgelu pretrained=openai",
+  "revision": "977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d",
+  "file": "FoodLens\\data\\cache\\open_clip\\models--timm--vit_base_patch16_clip_224.openai\\snapshots\\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\\open_clip_model.safetensors",
+  "bytes": 598516980,
+  "sha256": "4B8699299B1E8997753C64B052BA32031449D5D853F55A039148560EE02B820F"
+}

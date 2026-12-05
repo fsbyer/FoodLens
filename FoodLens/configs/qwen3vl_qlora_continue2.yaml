@@ -1,0 +1,21 @@
+# Cloud only. Fresh two-epoch continuation from the frozen Epoch 3 adapter.
+model_id: Qwen/Qwen3-VL-8B-Instruct
+data_dir: data/cloud_qwen3vl
+image_root: ..
+output_dir: outputs/qwen3vl_qlora_continue2
+initial_adapter: outputs/qwen3vl_qlora/epoch_03
+resume:
+epochs: 2
+skip_training_validation: true
+learning_rate: 0.00002
+weight_decay: 0.01
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+grad_accum_steps: 16
+warmup_ratio: 0.03
+grad_clip: 1.0
+min_pixels: 200704
+max_pixels: 401408
+max_new_tokens: 256
+seed: 20261202

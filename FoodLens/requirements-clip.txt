@@ -1,0 +1,6 @@
+# Optional A3-CLIP visual encoder support (core FoodLens environment is unchanged).
+open_clip_torch==2.32.0
+ftfy==6.3.1
+huggingface-hub==2.5.0
+safetensors==0.8.0
+timm==1.0.31

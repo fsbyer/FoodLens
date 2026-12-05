@@ -1,0 +1,61 @@
+{
+  "status": "ok",
+  "oom_error": null,
+  "model": "a3_vit_transformer",
+  "config": "configs\\a3_food500_8gb.yaml",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_total_bytes": 8585216000,
+  "image_size": 224,
+  "phase": "partial_unfreeze",
+  "unfreeze_layers": [
+    "layers.11"
+  ],
+  "batch_size": 1,
+  "warmup_steps": 2,
+  "measured_steps": 6,
+  "mean_step_seconds": 0.04942158333324187,
+  "images_per_second": 20.234074518761552,
+  "target_tokens_per_second": 391.1921073627234,
+  "mean_token_ce": 8.47650941212972,
+  "gpu_peak_allocated_gb": 0.904666624,
+  "gpu_peak_reserved_gb": 0.981467136,
+  "observations": [
+    {
+      "seconds": 0.05726950000098441,
+      "images": 1,
+      "tokens": 19,
+      "loss": 8.580181121826172
+    },
+    {
+      "seconds": 0.05913280000095256,
+      "images": 1,
+      "tokens": 17,
+      "loss": 8.551470756530762
+    },
+    {
+      "seconds": 0.048332499998650746,
+      "images": 1,
+      "tokens": 12,
+      "loss": 8.452474594116211
+    },
+    {
+      "seconds": 0.04388539999854402,
+      "images": 1,
+      "tokens": 14,
+      "loss": 8.459821701049805
+    },
+    {
+      "seconds": 0.046890900001017144,
+      "images": 1,
+      "tokens": 20,
+      "loss": 8.431836128234863
+    },
+    {
+      "seconds": 0.041018399999302346,
+      "images": 1,
+      "tokens": 34,
+      "loss": 8.383272171020508
+    }
+  ]
+}

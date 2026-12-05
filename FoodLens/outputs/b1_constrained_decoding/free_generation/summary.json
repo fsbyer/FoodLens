@@ -1,0 +1,97 @@
+{
+  "method": "free_generation",
+  "metrics": {
+    "json_valid_rate": 0.9975845410628019,
+    "schema_compliance_rate": 0.9951690821256038,
+    "ingredient_precision": 0.39870689655172414,
+    "ingredient_recall": 0.31232414181204277,
+    "ingredient_f1": 0.3502682234143263,
+    "item_weight_mae_g": 70.20107115531752,
+    "item_weight_mse_g2": 775955.0881331293,
+    "item_weight_pairs": 2614,
+    "item_weight_absolute_error_quantiles_g": {
+      "median": 27.5,
+      "p90": 119.4,
+      "p99": 322.09399999999823,
+      "max": 44681.0
+    },
+    "dish_mae": {
+      "total_weight_g": 50271.82850241546,
+      "total_calories_kcal": 83214.86835748793,
+      "protein_g": 15.3743961352657,
+      "fat_g": 12.872946859903381,
+      "carbohydrate_g": 17.104347826086958
+    },
+    "dish_mse": {
+      "total_weight_g": 284951100873.9783,
+      "total_calories_kcal": 1437362028148.124,
+      "protein_g": 798.3458937198068,
+      "fat_g": 519.5252173913044,
+      "carbohydrate_g": 12194.619565217386
+    },
+    "dish_absolute_error_quantiles": {
+      "total_weight_g": {
+        "median": 141.0,
+        "p90": 1032.7,
+        "p99": 999882.28,
+        "max": 9999773.0
+      },
+      "total_calories_kcal": {
+        "median": 159.85000000000002,
+        "p90": 1000.77,
+        "p99": 255103.01,
+        "max": 22221946.0
+      },
+      "protein_g": {
+        "median": 9.55,
+        "p90": 35.0,
+        "p99": 85.56400000000004,
+        "max": 319.7
+      },
+      "fat_g": {
+        "median": 7.45,
+        "p90": 27.309999999999995,
+        "p99": 97.26700000000001,
+        "max": 201.20000000000002
+      },
+      "carbohydrate_g": {
+        "median": 7.1,
+        "p90": 26.809999999999995,
+        "p99": 71.20200000000006,
+        "max": 2206.7999999999997
+      }
+    },
+    "samples": 414,
+    "BLEU-1": 0.575637118077289,
+    "BLEU-2": 0.43681178153554023,
+    "BLEU-3": 0.3556737156473052,
+    "BLEU-4": 0.2768691278857195,
+    "METEOR": 0.3848515314772145,
+    "ROUGE-L": 0.6167471685158129,
+    "CIDEr-D": 0.2731119298686543
+  },
+  "anomalies": {
+    "invalid_json_count": 1,
+    "schema_failure_count": 2,
+    "samples_with_repeated_digit_runs_ge_5": 25,
+    "generated_numeric_value_counts": {
+      "negative": 0,
+      "nonfinite": 0,
+      "extreme": 19,
+      "extreme_by_field": {
+        "total_calories_kcal": 6,
+        "total_weight_g": 12,
+        "item_weight_g": 1
+      },
+      "parsed_numeric_values_by_field": {
+        "item_weight_g": 2033,
+        "total_weight_g": 413,
+        "total_calories_kcal": 413,
+        "protein_g": 413,
+        "fat_g": 413,
+        "carbohydrate_g": 413
+      }
+    }
+  },
+  "mean_generation_tokens": 105.54589371980677
+}

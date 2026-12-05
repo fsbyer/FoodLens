@@ -1,0 +1,24 @@
+{
+  "description": "Frozen Food-500 Cap final-test evaluation: eight predeclared model/decoder groups.",
+  "dataset": {
+    "processed_dir": "data/processed/food500_cap",
+    "image_root": "data/external/food500_cap/images",
+    "test_image_root": "data/external/food500_cap/test_images",
+    "manifests": {
+      "val": "val.jsonl",
+      "test": "test.jsonl"
+    }
+  },
+  "metrics": ["BLEU-1", "BLEU-2", "BLEU-3", "BLEU-4", "METEOR", "ROUGE-L", "CIDEr-D"],
+  "max_caption_length": 40,
+  "models": [
+    {"name": "A1-Base-greedy", "architecture": "A1", "checkpoint": "checkpoints/a1_food500/best.pt", "decoder": "greedy", "beam_size": 1, "length_penalty": null},
+    {"name": "A2-Base-greedy", "architecture": "A2", "checkpoint": "checkpoints/a2_food500_8gb/best.pt", "decoder": "greedy", "beam_size": 1, "length_penalty": null},
+    {"name": "A3-Base-greedy", "architecture": "A3", "checkpoint": "checkpoints/a3_food500_8gb/best.pt", "decoder": "greedy", "beam_size": 1, "length_penalty": null},
+    {"name": "A2-HR-320-greedy", "architecture": "A2", "checkpoint": "checkpoints/a2_food500_hr320_8gb/best.pt", "decoder": "greedy", "beam_size": 1, "length_penalty": null},
+    {"name": "A3-FT-greedy", "architecture": "A3", "checkpoint": "checkpoints/a3_food500_ft4_8gb/best.pt", "decoder": "greedy", "beam_size": 1, "length_penalty": null},
+    {"name": "A1-Base-beam5-lp07", "architecture": "A1", "checkpoint": "checkpoints/a1_food500/best.pt", "decoder": "beam", "beam_size": 5, "length_penalty": 0.7},
+    {"name": "A2-HR-320-beam5-lp07", "architecture": "A2", "checkpoint": "checkpoints/a2_food500_hr320_8gb/best.pt", "decoder": "beam", "beam_size": 5, "length_penalty": 0.7},
+    {"name": "A3-FT-beam3-lp10", "architecture": "A3", "checkpoint": "checkpoints/a3_food500_ft4_8gb/best.pt", "decoder": "beam", "beam_size": 3, "length_penalty": 1.0}
+  ]
+}

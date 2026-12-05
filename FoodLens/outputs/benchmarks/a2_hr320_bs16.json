@@ -1,0 +1,43 @@
+{
+  "status": "ok",
+  "oom_error": null,
+  "model": "a2_cnn_grid_attention_gru",
+  "config": "configs\\a2_food500_hr320_8gb.yaml",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_total_bytes": 8585216000,
+  "image_size": 320,
+  "phase": "partial_unfreeze",
+  "unfreeze_layers": [
+    "layer4"
+  ],
+  "batch_size": 16,
+  "warmup_steps": 1,
+  "measured_steps": 3,
+  "mean_step_seconds": 0.09309533333362197,
+  "images_per_second": 171.86683184925553,
+  "target_tokens_per_second": 3827.617567642795,
+  "mean_token_ce": 8.21519390741984,
+  "gpu_peak_allocated_gb": 0.776276992,
+  "gpu_peak_reserved_gb": 0.857735168,
+  "observations": [
+    {
+      "seconds": 0.09266510000088601,
+      "images": 16,
+      "tokens": 333,
+      "loss": 8.405123710632324
+    },
+    {
+      "seconds": 0.09562259999984235,
+      "images": 16,
+      "tokens": 373,
+      "loss": 8.276098251342773
+    },
+    {
+      "seconds": 0.09099830000013753,
+      "images": 16,
+      "tokens": 363,
+      "loss": 7.964359760284424
+    }
+  ]
+}

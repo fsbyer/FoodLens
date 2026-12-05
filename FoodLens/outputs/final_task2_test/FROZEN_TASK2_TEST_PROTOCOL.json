@@ -1,0 +1,213 @@
+{
+  "protocol_version": 3,
+  "purpose": "Nutrition5k-student formal test; prediction and scoring only",
+  "status": "formal test completed; frozen models/configs unchanged",
+  "test_target_labels_used_for_selection_or_tuning": false,
+  "test_manifest_and_image_integrity_checked": true,
+  "test_integrity_audit": "outputs/final_task2_test/asset_check_test.json",
+  "test_split": {
+    "annotation": "../annotations/test.jsonl",
+    "image_root": "..",
+    "expected_samples": 506,
+    "id_order_sha256": "d50ab733dd9640670c877557e40b6d259967782f2fd6ab47e88bb61b8f63fbb2",
+    "integrity_audit": "outputs/final_task2_test/asset_check_test.json",
+    "audit_result": "506 unique IDs; no train/val overlap; 506/506 images readable"
+  },
+  "test_split_counts": {
+    "train": 2338,
+    "val": 414,
+    "test": 506
+  },
+  "test_sample_id_order_sha256": "d50ab733dd9640670c877557e40b6d259967782f2fd6ab47e88bb61b8f63fbb2",
+  "same_scope_rule": "all prediction ID lists must exactly equal the 506 ordered test IDs; any missing or extra ID aborts local aggregation",
+  "models": {
+    "B1-Free": {
+      "family": "B1",
+      "checkpoint": "checkpoints/b1_nutrition5k_student_continue30/best.pt",
+      "checkpoint_sha256": "022A8005B7FD7F2B1A29603FC353334F46C6F1C3F2D9F3F98EBED435C120C734",
+      "tokenizer": "data/processed/nutrition5k_student/b1_json_tokenizer.json",
+      "tokenizer_sha256": "16669731E0AD074E01A5039826F55EC7584938683457E852DC8A7644C641E9B0",
+      "resolution": 224,
+      "decoding": "greedy; no numeric caps or repeated-digit restrictions"
+    },
+    "B1-Numeric": {
+      "family": "B1",
+      "checkpoint": "checkpoints/b1_nutrition5k_student_continue30/best.pt",
+      "checkpoint_sha256": "022A8005B7FD7F2B1A29603FC353334F46C6F1C3F2D9F3F98EBED435C120C734",
+      "tokenizer": "data/processed/nutrition5k_student/b1_json_tokenizer.json",
+      "tokenizer_sha256": "16669731E0AD074E01A5039826F55EC7584938683457E852DC8A7644C641E9B0",
+      "resolution": 224,
+      "decoding": "greedy; numeric limits derived from training split only"
+    },
+    "B2-ZeroShot": {
+      "family": "B2",
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "adapter": null,
+      "precision": "BF16",
+      "quantized": false,
+      "do_sample": false,
+      "max_new_tokens": 256,
+      "min_pixels": 200704,
+      "max_pixels": 401408,
+      "evaluation_batch_size": 4
+    },
+    "B3-E4": {
+      "family": "B3",
+      "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+      "adapter_sha256": "b3f7dddb9900b7d4f1e3ac94bd769ff473c774bf3ca4d5a4fbff308c3683e337",
+      "precision": "BF16",
+      "quantized": false,
+      "do_sample": false,
+      "max_new_tokens": 256,
+      "min_pixels": 200704,
+      "max_pixels": 401408,
+      "evaluation_batch_size": 4,
+      "checkpoint_selection": {
+        "candidate_pool": [
+          "Epoch 3",
+          "continuation Epoch 1 (E4)",
+          "continuation Epoch 2 (E5)"
+        ],
+        "rule": {
+          "hard_gate": "JSON valid rate and schema compliance must both be 100%",
+          "pareto_dimensions": [
+            "ingredient_f1 (higher)",
+            "fixed_item_weight_mae_g (lower)",
+            "fixed_item_weight_mse_g2 and five dish-level MSEs (lower)"
+          ],
+          "tie_break_score": "geometric mean of eight ratios against Epoch3 BF16: ingredient F1, fixed-axis item-weight MAE, and six numeric MSEs; CIDEr-D is reported but is not a selector",
+          "candidate_pool": "Epoch3 BF16 baseline plus all provided continuation BF16 predictions"
+        },
+        "selected": "B3-Continue2-Stable-E1",
+        "equal_weight_geometric_score": 1.0302317786855888,
+        "validation_samples": 414,
+        "test_used_for_selection": false
+      },
+      "official_test_variants": {
+        "primary_raw": {
+          "name": "B3-E4-BF16-raw",
+          "item_weights_changed": false,
+          "dish_numeric_calibration": false
+        },
+        "secondary_calibrated": {
+          "name": "B3-E4-BF16-dish-calibrated",
+          "item_weights_changed": false,
+          "dish_numeric_calibration": true,
+          "calibration_file": "outputs/task2_final_acceptance/b3_continuation_final/e4_calibration/b3_dish_numeric_calibration.json",
+          "calibration_method": "5-fold OOF diagnostic, then aggregate target_sum/prediction_sum fit on all 414 validation predictions for frozen test inference",
+          "scales": {
+            "total_weight_g": 1.1984667964566385,
+            "total_calories_kcal": 1.363285061738007,
+            "protein_g": 1.3219268490001015,
+            "fat_g": 1.6607305691144159,
+            "carbohydrate_g": 1.199549965725866
+          }
+        }
+      }
+    },
+    "B3-E4-Calibrated": {
+      "family": "B3",
+      "source_model": "B3-E4",
+      "operation": "offline dish-only scaling after inference; no additional GPU generation",
+      "calibration": "outputs/task2_final_acceptance/b3_continuation_final/e4_calibration/b3_dish_numeric_calibration.json",
+      "scales": {
+        "total_weight_g": 1.1984667964566385,
+        "total_calories_kcal": 1.363285061738007,
+        "protein_g": 1.3219268490001015,
+        "fat_g": 1.6607305691144159,
+        "carbohydrate_g": 1.199549965725866
+      },
+      "item_weights_changed": false
+    },
+    "B4-Base": {
+      "family": "B4",
+      "checkpoint": "checkpoints/b4_nutrition5k_student/best.pt",
+      "checkpoint_sha256": "7F23E41827B9D56299EC09446AD2D956E9794C6EE41E13098225E598E1A75681",
+      "config": "configs/b4_nutrition5k_student.yaml",
+      "threshold": 0.15,
+      "test_threshold": 0.15,
+      "threshold_source": "frozen validation threshold under common threshold protocol; no test search"
+    },
+    "B4-ClassWeighted": {
+      "family": "B4",
+      "checkpoint": "checkpoints/b4_nutrition5k_student_pos_weight_raw/best.pt",
+      "checkpoint_sha256": "F58696A8E9200513F33911CF957FC9097A36E01C1AE6DC2ECCD3E0D9383BFDF4",
+      "config": "configs/b4_nutrition5k_student_pos_weight_raw.yaml",
+      "threshold": 0.4,
+      "test_threshold": 0.4,
+      "threshold_source": "frozen validation threshold; no test search"
+    },
+    "Train-Stats-Baseline": {
+      "family": "Baseline",
+      "statistics_source": "train split only",
+      "description": "train mean dish nutrients plus train-frequency top-k ingredients with train mean class mass"
+    }
+  },
+  "metrics": {
+    "caption": [
+      "BLEU-1",
+      "BLEU-2",
+      "BLEU-3",
+      "BLEU-4",
+      "METEOR",
+      "ROUGE-L",
+      "CIDEr-D"
+    ],
+    "structure": [
+      "json_valid_rate",
+      "schema_compliance_rate"
+    ],
+    "ingredients": [
+      "precision",
+      "recall",
+      "F1",
+      "mass_weighted_recall"
+    ],
+    "item_weight": [
+      "union_mae_g",
+      "union_mse_g2",
+      "fixed_denominator_mae_g",
+      "fixed_denominator_mse_g2",
+      "missed_mass_g",
+      "false_positive_mass_g",
+      "matched_item_absolute_error_g"
+    ],
+    "dish_fields": [
+      "MAE",
+      "MSE",
+      "PMAE"
+    ],
+    "runtime": [
+      "inference_seconds",
+      "samples_per_second"
+    ]
+  },
+  "matching_and_failure_policy": {
+    "ingredient_matching": "exact names; duplicate names aggregated",
+    "invalid_json": "retained in the denominator; empty ingredients and zero numeric outputs",
+    "missing_or_extra_predictions": "abort before scoring; no model-specific sample dropping",
+    "PMAE": "sum(abs(pred-target))/sum(target)*100; report separately from per-sample MAPE",
+    "test_labels": "score only; do not fit thresholds/calibration or select models"
+  },
+  "entry_points": {
+    "local_b1_b4": "scripts/run_task2_local_test.ps1 -ConfirmTest",
+    "cloud_b2_b3": "bash scripts/run_task2_qwen_test.sh",
+    "cloud_predictions_archive": "outputs/final_task2_test/qwen_predictions_cloud.tar.gz",
+    "local_final_score": "scripts/finalize_task2_test.ps1 -ConfirmTest",
+    "unified_scorer": "scripts/summarize_task2_frozen_test.py"
+  },
+  "test_selection_or_tuning": false,
+  "known_runner_gap": null,
+  "remaining_external_dependency": "AutoDL run is not performed in this preparation phase; its existing local Qwen cache and E4 Adapter must remain available. The original cloud model revision was not saved in training metadata; the runner uses local_files_only and records the loaded revision. Record that revision with the test results because a historical revision comparison cannot be performed locally.",
+  "test_execution_status": "completed",
+  "test_execution_result": {
+    "sample_count_per_model": 506,
+    "all_frozen_candidates_scored": true,
+    "same_sample_ids_for_all_models": true,
+    "B3_calibrated_from": "B3-E4 predictions using frozen validation-fitted coefficients; no additional inference",
+    "summary_json": "outputs/final_task2_test/summary/test_metrics.json",
+    "summary_csv": "outputs/final_task2_test/summary/test_metrics.csv",
+    "sample_ids": "outputs/final_task2_test/summary/test_sample_ids.json"
+  }
+}

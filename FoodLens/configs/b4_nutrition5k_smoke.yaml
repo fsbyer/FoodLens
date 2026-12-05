@@ -1,0 +1,40 @@
+seed: 20261201
+device: auto
+paths:
+  annotations_dir: ../annotations
+  image_root: ..
+  processed_dir: data/processed/nutrition5k_student
+  weights_cache_dir: data/cache/torch
+  ingredient_vocab: data/processed/nutrition5k_student/ingredient_vocab.json
+  target_stats: data/processed/nutrition5k_student/b4_target_stats.json
+  checkpoint_dir: checkpoints/b4_nutrition5k_smoke
+  output_dir: outputs/b4_nutrition5k_smoke
+data:
+  image_size: 224
+  num_workers: 0
+model:
+  backbone_name: vit_b_16
+  pretrained: true
+  dropout: 0.2
+  unfreeze_layers: [layers.11]
+training:
+  epochs: 1
+  batch_size: 2
+  grad_accum_steps: 1
+  encoder_lr: 0.00001
+  head_lr: 0.0003
+  weight_decay: 0.0
+  warmup_epochs: 0
+  freeze_encoder_epochs: 1
+  amp: true
+  amp_dtype: float16
+  grad_clip_norm: 1.0
+  lambda_cls: 1.0
+  lambda_item: 1.0
+  lambda_dish: 1.0
+  regression_loss: huber
+  ingredient_threshold_candidates: [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+  max_train_samples: 4
+  max_val_samples: 2
+  early_stopping_patience: 0
+  early_stopping_min_delta: 0.0001

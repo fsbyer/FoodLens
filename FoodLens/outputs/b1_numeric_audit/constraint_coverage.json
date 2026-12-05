@@ -1,0 +1,164 @@
+{
+  "split": "train+validation only",
+  "training_samples": 2338,
+  "validation_samples": 414,
+  "constraint_source": "Training split only; item weights aggregated by exact ingredient name within each dish; numeric caps are 2x train maximum.",
+  "item_count_constraint": {
+    "train_max_unique_items": 16,
+    "constraint_max_unique_items": 16,
+    "validation_max_unique_items": 15,
+    "validation_dishes_over_constraint": 0
+  },
+  "max_consecutive_same_digit_constraint": {
+    "train_max_run": 3,
+    "validation_numeric_values_over_train_run": 0,
+    "validation_numeric_value_count": 3847
+  },
+  "fields": {
+    "item_weight_g": {
+      "validation_value_count": 1777,
+      "train_max": 2991.0,
+      "constraint_cap_2x_train_max": 5982.0,
+      "val_values_above_train_max": 0,
+      "val_values_above_train_max_rate": 0.0,
+      "val_values_above_cap": 0,
+      "val_values_above_cap_rate": 0.0,
+      "validation_max": 557.0,
+      "validation_p99": 264.0,
+      "max_validation_to_train_max_ratio": 0.1862253426947509,
+      "largest_values": [
+        557.0,
+        370.0,
+        324.2,
+        324.2,
+        324.2,
+        308.0,
+        308.0,
+        300.0,
+        300.0,
+        282.0
+      ]
+    },
+    "total_weight_g": {
+      "validation_value_count": 414,
+      "train_max": 3051.0,
+      "constraint_cap_2x_train_max": 6102.0,
+      "val_values_above_train_max": 0,
+      "val_values_above_train_max_rate": 0.0,
+      "val_values_above_cap": 0,
+      "val_values_above_cap_rate": 0.0,
+      "validation_max": 1102.0,
+      "validation_p99": 733.8400000000001,
+      "max_validation_to_train_max_ratio": 0.3611930514585382,
+      "largest_values": [
+        1102.0,
+        937.0,
+        831.0,
+        831.0,
+        738.0,
+        706.0,
+        668.0,
+        662.0,
+        637.0,
+        636.0
+      ]
+    },
+    "total_calories_kcal": {
+      "validation_value_count": 414,
+      "train_max": 3943.3,
+      "constraint_cap_2x_train_max": 7886.6,
+      "val_values_above_train_max": 0,
+      "val_values_above_train_max_rate": 0.0,
+      "val_values_above_cap": 0,
+      "val_values_above_cap_rate": 0.0,
+      "validation_max": 1264.5,
+      "validation_p99": 898.0290000000002,
+      "max_validation_to_train_max_ratio": 0.3206705043998681,
+      "largest_values": [
+        1264.5,
+        991.0,
+        945.7,
+        918.2,
+        905.4,
+        848.7,
+        813.5,
+        801.8,
+        787.8,
+        786.2
+      ]
+    },
+    "protein_g": {
+      "validation_value_count": 414,
+      "train_max": 147.5,
+      "constraint_cap_2x_train_max": 295.0,
+      "val_values_above_train_max": 0,
+      "val_values_above_train_max_rate": 0.0,
+      "val_values_above_cap": 0,
+      "val_values_above_cap_rate": 0.0,
+      "validation_max": 116.9,
+      "validation_p99": 82.961,
+      "max_validation_to_train_max_ratio": 0.792542372881356,
+      "largest_values": [
+        116.9,
+        108.8,
+        103.6,
+        100.6,
+        83.0,
+        82.7,
+        82.1,
+        81.8,
+        81.0,
+        76.8
+      ]
+    },
+    "fat_g": {
+      "validation_value_count": 414,
+      "train_max": 106.3,
+      "constraint_cap_2x_train_max": 212.6,
+      "val_values_above_train_max": 0,
+      "val_values_above_train_max_rate": 0.0,
+      "val_values_above_cap": 0,
+      "val_values_above_cap_rate": 0.0,
+      "validation_max": 76.8,
+      "validation_p99": 47.4,
+      "max_validation_to_train_max_ratio": 0.722483537158984,
+      "largest_values": [
+        76.8,
+        61.9,
+        53.0,
+        47.5,
+        47.4,
+        47.4,
+        46.8,
+        46.2,
+        46.2,
+        46.1
+      ]
+    },
+    "carbohydrate_g": {
+      "validation_value_count": 414,
+      "train_max": 844.6,
+      "constraint_cap_2x_train_max": 1689.2,
+      "val_values_above_train_max": 0,
+      "val_values_above_train_max_rate": 0.0,
+      "val_values_above_cap": 0,
+      "val_values_above_cap_rate": 0.0,
+      "validation_max": 101.3,
+      "validation_p99": 68.04900000000002,
+      "max_validation_to_train_max_ratio": 0.11993843239403267,
+      "largest_values": [
+        101.3,
+        98.6,
+        74.6,
+        69.7,
+        68.4,
+        65.7,
+        64.8,
+        63.7,
+        60.5,
+        58.7
+      ]
+    }
+  },
+  "interpretation": "Values above the train maximum but below the 2x cap are legitimate validation tail values accommodated by the current numeric bound; values beyond the cap would be at risk of being disallowed."
+}

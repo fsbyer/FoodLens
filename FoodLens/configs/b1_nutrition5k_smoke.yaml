@@ -1,0 +1,43 @@
+seed: 20261201
+device: auto
+paths:
+  annotations_dir: ../annotations
+  image_root: ..
+  processed_dir: data/processed/nutrition5k_student
+  weights_cache_dir: data/cache/torch
+  tokenizer: data/processed/nutrition5k_student/b1_json_tokenizer.json
+  a3_init_checkpoint: checkpoints/a3_food500_8gb/best.pt
+  checkpoint_dir: checkpoints/b1_nutrition5k_smoke
+  output_dir: outputs/b1_nutrition5k_smoke
+data:
+  image_size: 224
+  max_sequence_length: 256
+  num_workers: 0
+model:
+  backbone_name: vit_b_16
+  pretrained: false
+  d_model: 512
+  num_heads: 8
+  decoder_layers: 4
+  feedforward_dim: 2048
+  dropout: 0.1
+  unfreeze_layers: [layers.11]
+training:
+  epochs: 1
+  batch_size: 2
+  grad_accum_steps: 1
+  decoder_lr: 0.0001
+  encoder_lr: 0.00001
+  weight_decay: 0.0
+  warmup_epochs: 0
+  freeze_encoder_epochs: 1
+  amp: true
+  amp_dtype: float16
+  grad_clip_norm: 1.0
+  max_train_samples: 4
+  max_val_samples: 2
+  early_stopping_patience: 0
+  early_stopping_min_delta: 0.001
+decoding:
+  beam_size: 3
+  length_penalty: 0.7

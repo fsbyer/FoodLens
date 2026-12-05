@@ -1,0 +1,65 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 20261201,
+  "train_records_used": 4,
+  "source_split": "train",
+  "real_images": true,
+  "checks": {
+    "b1": {
+      "a3_weights_loaded": 227,
+      "real_forward_shape": [
+        2,
+        52,
+        427
+      ],
+      "finite_gradient_parameters": 80,
+      "overfit_eval_loss_initial": 6.492019176483154,
+      "overfit_eval_loss_final": 4.34584903717041,
+      "overfit_losses": [
+        6.492019176483154,
+        6.214521408081055,
+        5.846513748168945,
+        5.701018810272217,
+        5.432670593261719,
+        5.175405502319336,
+        5.011207580566406,
+        4.81921911239624
+      ],
+      "loss_decreased": true,
+      "peak_cuda_allocated_gb": 0.72185856
+    },
+    "b4": {
+      "real_forward_shapes": {
+        "ingredient_logits": [
+          2,
+          151
+        ],
+        "item_mass_normalized": [
+          2,
+          151
+        ],
+        "dish_nutrition_normalized": [
+          2,
+          5
+        ]
+      },
+      "finite_total_loss": true,
+      "finite_gradient_parameters": 14,
+      "overfit_loss_initial": 1.8088059425354004,
+      "overfit_loss_final": 0.9417074918746948,
+      "overfit_losses": [
+        1.8088059425354004,
+        1.2841649055480957,
+        1.1019620895385742,
+        1.0924197435379028,
+        1.0078473091125488,
+        1.2034348249435425,
+        1.0433502197265625,
+        0.9245252013206482
+      ],
+      "loss_decreased": true,
+      "peak_cuda_allocated_gb": 0.549272576
+    }
+  }
+}

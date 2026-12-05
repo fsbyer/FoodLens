@@ -1,0 +1,12 @@
+{
+  "selection_metric": "val_token_ce",
+  "selection_rule": "strict minimum over completed validation epochs",
+  "strict_best_epoch": 15,
+  "strict_best_val_token_ce": 0.8874865134183791,
+  "legacy_min_delta_best_epoch": 14,
+  "legacy_min_delta_best_val_token_ce": 0.8876106540411158,
+  "difference_ce": 0.00012414062273669035,
+  "checkpoint_path": "checkpoints/b1_nutrition5k_student/best.pt",
+  "preserved_previous_checkpoint": "checkpoints/b1_nutrition5k_student/best_epoch014_min_delta_legacy.pt",
+  "reason": "The original run used min_delta for both checkpoint selection and early stopping. The checkpoint was corrected to strict validation minimum; raw epoch history remains unchanged."
+}

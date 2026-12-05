@@ -1,0 +1,215 @@
+{
+  "checkpoint": "FoodLens\\checkpoints\\b4_nutrition5k_student_pos_weight_raw\\best.pt",
+  "split": "train",
+  "fixed_batch_protocol": "First 40 train records in file order; 5 consecutive batches of 8; deterministic evaluation transform; eval mode to disable dropout.",
+  "classification_loss": "bce_pos_weight",
+  "lambdas": {
+    "ingredient": 1.0,
+    "item_mass": 1.0,
+    "dish": 1.0
+  },
+  "gradient_layer": "shared ViT encoder layer 11",
+  "task_loss_means_across_batches": {
+    "ingredient": {
+      "mean": 0.13295378610491754,
+      "std": 0.05100143724092886,
+      "min": 0.03812738135457039,
+      "max": 0.1757012903690338
+    },
+    "item_mass": {
+      "mean": 0.09108628891408443,
+      "std": 0.045709550661637816,
+      "min": 0.02806243486702442,
+      "max": 0.16103549301624298
+    },
+    "dish": {
+      "mean": 0.061427483707666396,
+      "std": 0.021130302568773057,
+      "min": 0.036727458238601685,
+      "max": 0.0873928889632225
+    }
+  },
+  "lambda_weighted_gradient_norms_across_batches": {
+    "ingredient": {
+      "mean": 0.6817611157894135,
+      "std": 0.2085969298795958,
+      "min": 0.3891443908214569,
+      "max": 0.9390969276428223
+    },
+    "item_mass": {
+      "mean": 2.1487829208374025,
+      "std": 0.5232787478168665,
+      "min": 1.402556300163269,
+      "max": 2.796088218688965
+    },
+    "dish": {
+      "mean": 1.6828023433685302,
+      "std": 0.5989504969330299,
+      "min": 0.965025782585144,
+      "max": 2.72200608253479
+    }
+  },
+  "pairwise_gradient_cosines_across_batches": {
+    "ingredient_vs_item_mass": {
+      "mean": 0.12937065213918686,
+      "std": 0.07197281196632332,
+      "min": 0.026619601994752884,
+      "max": 0.2093837410211563
+    },
+    "ingredient_vs_dish": {
+      "mean": 0.04709344878792763,
+      "std": 0.126166256385821,
+      "min": -0.17002540826797485,
+      "max": 0.217562735080719
+    },
+    "item_mass_vs_dish": {
+      "mean": 0.08502067178487778,
+      "std": 0.09301233039327743,
+      "min": -0.06025782600045204,
+      "max": 0.21047914028167725
+    }
+  },
+  "batches": [
+    {
+      "batch_index": 0,
+      "dish_ids": [
+        "dish_1559149615",
+        "dish_1559149650",
+        "dish_1559149688",
+        "dish_1559149719",
+        "dish_1559158263",
+        "dish_1559158354",
+        "dish_1559158425",
+        "dish_1568649312"
+      ],
+      "unweighted_loss_components": {
+        "ingredient": 0.03812738135457039,
+        "item_mass": 0.02806243486702442,
+        "dish": 0.05968615040183067
+      },
+      "lambda_weighted_encoder_gradient_norms": {
+        "ingredient": 0.3891443908214569,
+        "item_mass": 1.402556300163269,
+        "dish": 1.787170648574829
+      },
+      "pairwise_gradient_cosines": {
+        "ingredient_vs_item_mass": 0.026619601994752884,
+        "ingredient_vs_dish": -0.17002540826797485,
+        "item_mass_vs_dish": 0.07067744433879852
+      }
+    },
+    {
+      "batch_index": 1,
+      "dish_ids": [
+        "dish_1568649354",
+        "dish_1568649387",
+        "dish_1568649430",
+        "dish_1568660810",
+        "dish_1568664931",
+        "dish_1568664972",
+        "dish_1568665012",
+        "dish_1568665052"
+      ],
+      "unweighted_loss_components": {
+        "ingredient": 0.15399308502674103,
+        "item_mass": 0.10137884318828583,
+        "dish": 0.036727458238601685
+      },
+      "lambda_weighted_encoder_gradient_norms": {
+        "ingredient": 0.8899262547492981,
+        "item_mass": 2.2374746799468994,
+        "dish": 1.690151333808899
+      },
+      "pairwise_gradient_cosines": {
+        "ingredient_vs_item_mass": 0.18880461156368256,
+        "ingredient_vs_dish": 0.09034912288188934,
+        "item_mass_vs_dish": -0.06025782600045204
+      }
+    },
+    {
+      "batch_index": 2,
+      "dish_ids": [
+        "dish_1568665935",
+        "dish_1568665970",
+        "dish_1568666000",
+        "dish_1568666032",
+        "dish_1568666061",
+        "dish_1568666089",
+        "dish_1568666184",
+        "dish_1568666230"
+      ],
+      "unweighted_loss_components": {
+        "ingredient": 0.12335430830717087,
+        "item_mass": 0.10824313759803772,
+        "dish": 0.039928287267684937
+      },
+      "lambda_weighted_encoder_gradient_norms": {
+        "ingredient": 0.534327507019043,
+        "item_mass": 2.59283185005188,
+        "dish": 0.965025782585144
+      },
+      "pairwise_gradient_cosines": {
+        "ingredient_vs_item_mass": 0.15967890620231628,
+        "ingredient_vs_dish": 0.021291006356477737,
+        "item_mass_vs_dish": 0.15511883795261383
+      }
+    },
+    {
+      "batch_index": 3,
+      "dish_ids": [
+        "dish_1568666263",
+        "dish_1568666303",
+        "dish_1568666329",
+        "dish_1568666357",
+        "dish_1566587689",
+        "dish_1566587714",
+        "dish_1566587958",
+        "dish_1566588016"
+      ],
+      "unweighted_loss_components": {
+        "ingredient": 0.1757012903690338,
+        "item_mass": 0.16103549301624298,
+        "dish": 0.08340263366699219
+      },
+      "lambda_weighted_encoder_gradient_norms": {
+        "ingredient": 0.656310498714447,
+        "item_mass": 2.796088218688965,
+        "dish": 1.2496578693389893
+      },
+      "pairwise_gradient_cosines": {
+        "ingredient_vs_item_mass": 0.06236639991402626,
+        "ingredient_vs_dish": 0.07628978788852692,
+        "item_mass_vs_dish": 0.21047914028167725
+      }
+    },
+    {
+      "batch_index": 4,
+      "dish_ids": [
+        "dish_1566588066",
+        "dish_1566590536",
+        "dish_1566590566",
+        "dish_1566590946",
+        "dish_1566590987",
+        "dish_1566591048",
+        "dish_1566591080",
+        "dish_1566592456"
+      ],
+      "unweighted_loss_components": {
+        "ingredient": 0.17359286546707153,
+        "item_mass": 0.05671153590083122,
+        "dish": 0.0873928889632225
+      },
+      "lambda_weighted_encoder_gradient_norms": {
+        "ingredient": 0.9390969276428223,
+        "item_mass": 1.7149635553359985,
+        "dish": 2.72200608253479
+      },
+      "pairwise_gradient_cosines": {
+        "ingredient_vs_item_mass": 0.2093837410211563,
+        "ingredient_vs_dish": 0.217562735080719,
+        "item_mass_vs_dish": 0.04908576235175133
+      }
+    }
+  ],
+  "note": "Descriptive gradient audit on training records only; not a training run, validation metric, or model-selection signal."
+}

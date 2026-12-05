@@ -1,0 +1,81 @@
+{
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "adapter": null,
+  "quantized": true,
+  "split": "val",
+  "samples": 414,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 256
+  },
+  "metrics": {
+    "json_valid_rate": 0.9903381642512077,
+    "schema_compliance_rate": 0.9903381642512077,
+    "ingredient_precision": 0.4884645982498011,
+    "ingredient_recall": 0.345526167698368,
+    "ingredient_f1": 0.4047462096242584,
+    "item_weight_mae_g": 57.03305785123967,
+    "item_weight_mse_g2": 6219.882371900826,
+    "item_weight_pairs": 2420,
+    "item_weight_absolute_error_quantiles_g": {
+      "median": 41.0,
+      "p90": 126.0,
+      "p99": 250.0,
+      "max": 557.0
+    },
+    "dish_mae": {
+      "total_weight_g": 112.84299516908213,
+      "total_calories_kcal": 296.3707729468599,
+      "protein_g": 10.640821256038647,
+      "fat_g": 10.760144927536231,
+      "carbohydrate_g": 18.626328502415458
+    },
+    "dish_mse": {
+      "total_weight_g": 20703.727053140097,
+      "total_calories_kcal": 152483.88176328503,
+      "protein_g": 232.52002415458935,
+      "fat_g": 217.0855797101449,
+      "carbohydrate_g": 699.927270531401
+    },
+    "dish_absolute_error_quantiles": {
+      "total_weight_g": {
+        "median": 93.5,
+        "p90": 236.7,
+        "p99": 409.96000000000004,
+        "max": 502.0
+      },
+      "total_calories_kcal": {
+        "median": 218.1,
+        "p90": 740.4399999999999,
+        "p99": 955.1080000000002,
+        "max": 1154.2
+      },
+      "protein_g": {
+        "median": 7.6,
+        "p90": 24.68999999999999,
+        "p99": 51.41000000000001,
+        "max": 66.9
+      },
+      "fat_g": {
+        "median": 8.3,
+        "p90": 22.809999999999995,
+        "p99": 47.22700000000001,
+        "max": 56.5
+      },
+      "carbohydrate_g": {
+        "median": 12.65,
+        "p90": 46.55999999999999,
+        "p99": 78.766,
+        "max": 98.3
+      }
+    },
+    "samples": 414,
+    "BLEU-1": 0.5557736640899494,
+    "BLEU-2": 0.4283247840397583,
+    "BLEU-3": 0.3528059778241159,
+    "BLEU-4": 0.2801665022670717,
+    "METEOR": 0.37517966933469415,
+    "ROUGE-L": 0.6117659867148648,
+    "CIDEr-D": 0.27368533416137125
+  }
+}

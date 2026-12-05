@@ -1,0 +1,36 @@
+{
+  "run_id": "20261201_184609",
+  "model": "a2_cnn_grid_attention_gru",
+  "epochs_completed": 30,
+  "selection_metric": "validation CIDEr-D",
+  "best_epoch": 21,
+  "best_validation_metrics": {
+    "BLEU-1": 0.3479374353688648,
+    "BLEU-2": 0.18728530329660875,
+    "BLEU-3": 0.11004237938724366,
+    "BLEU-4": 0.06616760298956934,
+    "METEOR": 0.1300947079334185,
+    "ROUGE-L": 0.2931781678457117,
+    "CIDEr-D": 0.549048675057134
+  },
+  "best_train_token_ce": 1.9247605917538628,
+  "last_epoch": 30,
+  "last_train_token_ce": 1.8172018787310456,
+  "last_validation_metrics": {
+    "BLEU-1": 0.34767011436853823,
+    "BLEU-2": 0.18729410385759954,
+    "BLEU-3": 0.11035399034427323,
+    "BLEU-4": 0.0667144217442013,
+    "METEOR": 0.1299648870236775,
+    "ROUGE-L": 0.28934431790850806,
+    "CIDEr-D": 0.5328148219783031
+  },
+  "total_epoch_seconds": 3305.0081362999917,
+  "mean_epoch_seconds": 110.1669378766664,
+  "peak_cuda_allocated_gb": 0.813181952,
+  "peak_cuda_reserved_gb": 0.868220928,
+  "checkpoint_best": "checkpoints/a2_food500_8gb/best.pt",
+  "checkpoint_last": "checkpoints/a2_food500_8gb/last.pt",
+  "test_metrics_computed": false,
+  "test_used_for_model_selection": false
+}

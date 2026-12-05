@@ -1,0 +1,332 @@
+{
+  "split": "validation",
+  "num_images": 993,
+  "protocol": "Existing six-setting A1/A2/A3 decoding grid, same fixed 993-image validation manifest; no test split.",
+  "decoders": [
+    {
+      "name": "greedy",
+      "beam_size": 1,
+      "length_penalty": null
+    },
+    {
+      "name": "beam2_lp07",
+      "beam_size": 2,
+      "length_penalty": 0.7
+    },
+    {
+      "name": "beam3_lp00",
+      "beam_size": 3,
+      "length_penalty": 0.0
+    },
+    {
+      "name": "beam3_lp07",
+      "beam_size": 3,
+      "length_penalty": 0.7
+    },
+    {
+      "name": "beam3_lp10",
+      "beam_size": 3,
+      "length_penalty": 1.0
+    },
+    {
+      "name": "beam5_lp07",
+      "beam_size": 5,
+      "length_penalty": 0.7
+    }
+  ],
+  "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "METEOR",
+    "ROUGE-L",
+    "CIDEr-D"
+  ],
+  "models": {
+    "A2-HR-320": {
+      "architecture": "A2",
+      "checkpoint": "FoodLens\\checkpoints\\a2_food500_hr320_8gb\\best.pt",
+      "images": 993,
+      "full_grid_wall_seconds_including_encoder": 45.58165559999907,
+      "full_grid_captions_per_second": 130.71047818631936,
+      "peak_cuda_allocated_gb": 0.284310528,
+      "results": {
+        "greedy": {
+          "decoder": {
+            "name": "greedy",
+            "beam_size": 1,
+            "length_penalty": null
+          },
+          "metrics": {
+            "BLEU-1": 0.357179777555402,
+            "BLEU-2": 0.19762470641339222,
+            "BLEU-3": 0.118982816907761,
+            "BLEU-4": 0.07265216617573407,
+            "METEOR": 0.13580207882367187,
+            "ROUGE-L": 0.29783852976167013,
+            "CIDEr-D": 0.5910926231387477
+          },
+          "generation_length_tokens": {
+            "mean": 20.44008056394763,
+            "median": 19,
+            "min": 9,
+            "max": 40
+          }
+        },
+        "beam2_lp07": {
+          "decoder": {
+            "name": "beam2_lp07",
+            "beam_size": 2,
+            "length_penalty": 0.7
+          },
+          "metrics": {
+            "BLEU-1": 0.3499885468397478,
+            "BLEU-2": 0.19299544405840463,
+            "BLEU-3": 0.11656955330039502,
+            "BLEU-4": 0.07226343184420726,
+            "METEOR": 0.13497403357362933,
+            "ROUGE-L": 0.29750214079250703,
+            "CIDEr-D": 0.6135805087091658
+          },
+          "generation_length_tokens": {
+            "mean": 19.63544813695871,
+            "median": 19,
+            "min": 9,
+            "max": 40
+          }
+        },
+        "beam3_lp00": {
+          "decoder": {
+            "name": "beam3_lp00",
+            "beam_size": 3,
+            "length_penalty": 0.0
+          },
+          "metrics": {
+            "BLEU-1": 0.33786211387685067,
+            "BLEU-2": 0.18578478750408778,
+            "BLEU-3": 0.11206613199043633,
+            "BLEU-4": 0.06977357298408313,
+            "METEOR": 0.1324725982888338,
+            "ROUGE-L": 0.29348274396903856,
+            "CIDEr-D": 0.6130029848143965
+          },
+          "generation_length_tokens": {
+            "mean": 18.754279959718026,
+            "median": 18,
+            "min": 9,
+            "max": 40
+          }
+        },
+        "beam3_lp07": {
+          "decoder": {
+            "name": "beam3_lp07",
+            "beam_size": 3,
+            "length_penalty": 0.7
+          },
+          "metrics": {
+            "BLEU-1": 0.3466298548451995,
+            "BLEU-2": 0.1923103911154478,
+            "BLEU-3": 0.11669270568198649,
+            "BLEU-4": 0.07307257734090015,
+            "METEOR": 0.1345392003612976,
+            "ROUGE-L": 0.2955852033149309,
+            "CIDEr-D": 0.6201125830737779
+          },
+          "generation_length_tokens": {
+            "mean": 19.361530715005035,
+            "median": 18,
+            "min": 9,
+            "max": 40
+          }
+        },
+        "beam3_lp10": {
+          "decoder": {
+            "name": "beam3_lp10",
+            "beam_size": 3,
+            "length_penalty": 1.0
+          },
+          "metrics": {
+            "BLEU-1": 0.3562068355331271,
+            "BLEU-2": 0.19796986122215876,
+            "BLEU-3": 0.12011271722316302,
+            "BLEU-4": 0.07468364781030849,
+            "METEOR": 0.1367036629434147,
+            "ROUGE-L": 0.297537143917143,
+            "CIDEr-D": 0.61863284335782
+          },
+          "generation_length_tokens": {
+            "mean": 20.26686807653575,
+            "median": 19,
+            "min": 9,
+            "max": 40
+          }
+        },
+        "beam5_lp07": {
+          "decoder": {
+            "name": "beam5_lp07",
+            "beam_size": 5,
+            "length_penalty": 0.7
+          },
+          "metrics": {
+            "BLEU-1": 0.3461292031235006,
+            "BLEU-2": 0.19429016201467897,
+            "BLEU-3": 0.11905475395937734,
+            "BLEU-4": 0.07444558364215455,
+            "METEOR": 0.13543109117845867,
+            "ROUGE-L": 0.29956608717903105,
+            "CIDEr-D": 0.6228308582830474
+          },
+          "generation_length_tokens": {
+            "mean": 18.68781470292044,
+            "median": 18,
+            "min": 7,
+            "max": 40
+          }
+        }
+      }
+    },
+    "A3-FT": {
+      "architecture": "A3",
+      "checkpoint": "FoodLens\\checkpoints\\a3_food500_ft4_8gb\\best.pt",
+      "images": 993,
+      "full_grid_wall_seconds_including_encoder": 155.9625402999991,
+      "full_grid_captions_per_second": 38.20148087187853,
+      "peak_cuda_allocated_gb": 0.526808576,
+      "results": {
+        "greedy": {
+          "decoder": {
+            "name": "greedy",
+            "beam_size": 1,
+            "length_penalty": null
+          },
+          "metrics": {
+            "BLEU-1": 0.3420280040996881,
+            "BLEU-2": 0.18306191049613496,
+            "BLEU-3": 0.10763648067898539,
+            "BLEU-4": 0.06419357508332178,
+            "METEOR": 0.1293478002997295,
+            "ROUGE-L": 0.2858699638565741,
+            "CIDEr-D": 0.5198258340362761
+          },
+          "generation_length_tokens": {
+            "mean": 19.983887210473313,
+            "median": 19,
+            "min": 9,
+            "max": 40
+          }
+        },
+        "beam2_lp07": {
+          "decoder": {
+            "name": "beam2_lp07",
+            "beam_size": 2,
+            "length_penalty": 0.7
+          },
+          "metrics": {
+            "BLEU-1": 0.334895587032535,
+            "BLEU-2": 0.18043528371104375,
+            "BLEU-3": 0.10576467966514874,
+            "BLEU-4": 0.06268271748161519,
+            "METEOR": 0.1299521119248049,
+            "ROUGE-L": 0.28635939913792346,
+            "CIDEr-D": 0.5562770881706822
+          },
+          "generation_length_tokens": {
+            "mean": 19.181268882175228,
+            "median": 18,
+            "min": 7,
+            "max": 40
+          }
+        },
+        "beam3_lp00": {
+          "decoder": {
+            "name": "beam3_lp00",
+            "beam_size": 3,
+            "length_penalty": 0.0
+          },
+          "metrics": {
+            "BLEU-1": 0.31888443554818363,
+            "BLEU-2": 0.17368784770085743,
+            "BLEU-3": 0.10266297923590965,
+            "BLEU-4": 0.06185571148644665,
+            "METEOR": 0.12808436357870007,
+            "ROUGE-L": 0.2838450533424789,
+            "CIDEr-D": 0.5585978481497917
+          },
+          "generation_length_tokens": {
+            "mean": 17.608257804632427,
+            "median": 16,
+            "min": 7,
+            "max": 40
+          }
+        },
+        "beam3_lp07": {
+          "decoder": {
+            "name": "beam3_lp07",
+            "beam_size": 3,
+            "length_penalty": 0.7
+          },
+          "metrics": {
+            "BLEU-1": 0.32799886105986165,
+            "BLEU-2": 0.17890016038921422,
+            "BLEU-3": 0.10548660732462392,
+            "BLEU-4": 0.0634630619615526,
+            "METEOR": 0.12996659859758067,
+            "ROUGE-L": 0.2860849433312929,
+            "CIDEr-D": 0.5651900713054838
+          },
+          "generation_length_tokens": {
+            "mean": 18.268882175226587,
+            "median": 17,
+            "min": 7,
+            "max": 40
+          }
+        },
+        "beam3_lp10": {
+          "decoder": {
+            "name": "beam3_lp10",
+            "beam_size": 3,
+            "length_penalty": 1.0
+          },
+          "metrics": {
+            "BLEU-1": 0.3374573381365289,
+            "BLEU-2": 0.18488484269763233,
+            "BLEU-3": 0.10919552530584159,
+            "BLEU-4": 0.06602907620696938,
+            "METEOR": 0.13195414509580497,
+            "ROUGE-L": 0.28785320651428853,
+            "CIDEr-D": 0.5661249084655965
+          },
+          "generation_length_tokens": {
+            "mean": 19.065458207452163,
+            "median": 18,
+            "min": 7,
+            "max": 40
+          }
+        },
+        "beam5_lp07": {
+          "decoder": {
+            "name": "beam5_lp07",
+            "beam_size": 5,
+            "length_penalty": 0.7
+          },
+          "metrics": {
+            "BLEU-1": 0.32031081403889367,
+            "BLEU-2": 0.17302809230708088,
+            "BLEU-3": 0.10241354038585165,
+            "BLEU-4": 0.062318747468759816,
+            "METEOR": 0.12736585869694866,
+            "ROUGE-L": 0.28204200128695717,
+            "CIDEr-D": 0.5619150825888748
+          },
+          "generation_length_tokens": {
+            "mean": 17.726082578046324,
+            "median": 16,
+            "min": 7,
+            "max": 40
+          }
+        }
+      }
+    }
+  }
+}

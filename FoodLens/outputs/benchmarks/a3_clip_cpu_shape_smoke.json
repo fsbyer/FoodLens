@@ -1,0 +1,23 @@
+{
+  "backbone": "clip_vit_b_16",
+  "grid": [
+    14,
+    14
+  ],
+  "patch_shape": [
+    1,
+    196,
+    512
+  ],
+  "logits_shape": [
+    1,
+    1,
+    4965
+  ],
+  "finite": true,
+  "total_params": 108119909,
+  "encoder_params": 85799424,
+  "encoder_trainable_params": 7087872,
+  "clip_projection_removed": true,
+  "positional_tokens": 197
+}

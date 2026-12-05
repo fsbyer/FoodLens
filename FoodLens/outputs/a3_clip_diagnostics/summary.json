@@ -1,0 +1,109 @@
+{
+  "checkpoint": "FoodLens\\checkpoints\\a3_clip_food500_8gb\\best.pt",
+  "split": "validation",
+  "num_images": 993,
+  "seed": 20261202,
+  "visual_feature_shape_per_image": [
+    196,
+    512
+  ],
+  "visual_feature_norm_mean": 15.751204490661621,
+  "visual_feature_norm_std": 2.6914641857147217,
+  "feature_cache_wall_seconds": 12.317844400000467,
+  "diagnostic_total_seconds_including_generation": 65.85185120000097,
+  "peak_cuda_allocated_gb": 0.500430848,
+  "condition_metrics": {
+    "correct_image_features": {
+      "caption_metrics": {
+        "BLEU-1": 0.281603341142901,
+        "BLEU-2": 0.12570430194323087,
+        "BLEU-3": 0.059478163378395045,
+        "BLEU-4": 0.022960834756656646,
+        "METEOR": 0.08480736413275713,
+        "ROUGE-L": 0.23081144542437027,
+        "CIDEr-D": 0.13775111217534539
+      },
+      "generation_diagnostics": {
+        "samples": 993,
+        "unique_full_text_count_exact_normalized": 33,
+        "samples_beyond_first_occurrence_of_full_text": 960,
+        "fraction_samples_beyond_first_occurrence": 0.9667673716012085,
+        "captions_with_any_adjacent_repeated_word": 0,
+        "adjacent_repeated_word_pairs_per_1000_tokens": 0.0,
+        "captions_with_repeated_bigram": 82,
+        "repeated_bigram_excess_total": 247,
+        "mean_word_tokens": 19.77240684793555,
+        "definition": "Full text is lowercased and whitespace-collapsed before exact uniqueness counting. Word tokens are regex [a-z0-9]+ optionally followed by apostrophe+s. Adjacent repeat rate counts identical consecutive word tokens per 1,000 tokens; repeated-bigram excess is occurrences beyond the first within each caption."
+      },
+      "word_length_median": 19,
+      "wall_seconds": 20.161819100001594
+    },
+    "deranged_other_image_features": {
+      "caption_metrics": {
+        "BLEU-1": 0.27798716512171345,
+        "BLEU-2": 0.12248326634457618,
+        "BLEU-3": 0.05709972889155337,
+        "BLEU-4": 0.021467317308801907,
+        "METEOR": 0.0828908176615807,
+        "ROUGE-L": 0.22824407022021476,
+        "CIDEr-D": 0.12745233755077964
+      },
+      "generation_diagnostics": {
+        "samples": 993,
+        "unique_full_text_count_exact_normalized": 33,
+        "samples_beyond_first_occurrence_of_full_text": 960,
+        "fraction_samples_beyond_first_occurrence": 0.9667673716012085,
+        "captions_with_any_adjacent_repeated_word": 0,
+        "adjacent_repeated_word_pairs_per_1000_tokens": 0.0,
+        "captions_with_repeated_bigram": 82,
+        "repeated_bigram_excess_total": 247,
+        "mean_word_tokens": 19.77240684793555,
+        "definition": "Full text is lowercased and whitespace-collapsed before exact uniqueness counting. Word tokens are regex [a-z0-9]+ optionally followed by apostrophe+s. Adjacent repeat rate counts identical consecutive word tokens per 1,000 tokens; repeated-bigram excess is occurrences beyond the first within each caption."
+      },
+      "word_length_median": 19,
+      "wall_seconds": 23.09942880000017
+    },
+    "dataset_mean_patch_features": {
+      "caption_metrics": {
+        "BLEU-1": 0.26199183760002853,
+        "BLEU-2": 0.10372442444686228,
+        "BLEU-3": 0.04840920679332923,
+        "BLEU-4": 0.01778118400017406,
+        "METEOR": 0.07100433450342758,
+        "ROUGE-L": 0.21286250407731672,
+        "CIDEr-D": 0.11978918508625165
+      },
+      "generation_diagnostics": {
+        "samples": 993,
+        "unique_full_text_count_exact_normalized": 1,
+        "samples_beyond_first_occurrence_of_full_text": 992,
+        "fraction_samples_beyond_first_occurrence": 0.998992950654582,
+        "captions_with_any_adjacent_repeated_word": 0,
+        "adjacent_repeated_word_pairs_per_1000_tokens": 0.0,
+        "captions_with_repeated_bigram": 993,
+        "repeated_bigram_excess_total": 1986,
+        "mean_word_tokens": 19,
+        "definition": "Full text is lowercased and whitespace-collapsed before exact uniqueness counting. Word tokens are regex [a-z0-9]+ optionally followed by apostrophe+s. Adjacent repeat rate counts identical consecutive word tokens per 1,000 tokens; repeated-bigram excess is occurrences beyond the first within each caption."
+      },
+      "word_length_median": 19,
+      "wall_seconds": 22.58236820000093
+    }
+  },
+  "caption_change_from_correct": {
+    "correct_image_features": {
+      "captions_different_from_correct_count": 0,
+      "captions_different_from_correct_rate": 0.0
+    },
+    "deranged_other_image_features": {
+      "captions_different_from_correct_count": 879,
+      "captions_different_from_correct_rate": 0.8851963746223565
+    },
+    "dataset_mean_patch_features": {
+      "captions_different_from_correct_count": 993,
+      "captions_different_from_correct_rate": 1.0
+    }
+  },
+  "shuffle_protocol": "A seeded random derangement maps each validation example to a different validation image feature; captions/references stay aligned to the original image.",
+  "mean_feature_protocol": "Each sample receives the spatial patchwise mean across all validation images; this is a diagnostic perturbation only, not a learned prior or model input in training.",
+  "interpretation_scope": "Validation-only diagnostic using a fixed existing checkpoint; no optimization, training, test evaluation, or model selection."
+}

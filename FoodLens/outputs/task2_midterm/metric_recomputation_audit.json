@@ -1,0 +1,62 @@
+{
+  "B1-free": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B1-format-constrained": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B1-train-stat-numeric": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B2-zero-shot-BF16": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B3-epoch03-BF16": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B4-base": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B4-posweight-lambda1": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B4-posweight-lambda2": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B4-posweight-lambda4": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  },
+  "B4-train-mean-baseline": {
+    "stored_vs_recomputed_max_abs_diff": 0.0,
+    "recomputed_samples": 414,
+    "fixed_denominator_axis_size": 157,
+    "fixed_denominator_pairs": 64998
+  }
+}

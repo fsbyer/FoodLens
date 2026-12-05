@@ -1,0 +1,17 @@
+{
+  "model": "a3_vit_transformer",
+  "config": "configs\\a3_food500_8gb.yaml",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "image_size": 224,
+  "sample_count": 1,
+  "caption_tokens": 8,
+  "unfreeze_layers": [
+    "layers.11"
+  ],
+  "encoder_parameters_with_grad": 12,
+  "example_gradient_parameter": "encoder.backbone.encoder.layers.encoder_layer_11.ln_1.weight",
+  "loss": 8.3671875,
+  "gpu_peak_allocated_gb": 0.903190528,
+  "gpu_peak_reserved_gb": 0.977272832
+}

@@ -1,0 +1,64 @@
+{
+  "split": "Nutrition5k-student validation only",
+  "samples": 414,
+  "same_dish_ids_and_targets_for_all_models": true,
+  "text_metrics": "canonical JSON serialization, duplicate ingredient aggregation, numeric rounding to 1 decimal, shared COCO-caption PTB tokenizer",
+  "ingredient_matching": "exact name; duplicate names aggregated by sum",
+  "union_item_weight_denominator": "per-dish union of predicted and target exact ingredient names",
+  "fixed_item_weight_denominator": "train vocabulary + validation target OOV names + other-predicted bucket, shared across models",
+  "quality_weighted_recall": "true mass of exact-name matched ingredients / total true ingredient mass",
+  "PMAE": "sum over validation dishes of absolute prediction error / sum of target values * 100; not mean per-dish APE/MAPE",
+  "test_split_read": false,
+  "all_models_share_targets": {
+    "B1-numeric-constrained": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B2-zero-shot-BF16": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B3-epoch03-BF16": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B3-dish-calibrated-OOF": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B4-unweighted": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B4-posweight-lambda1": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B4-posweight-lambda2": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B4-posweight-lambda4": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B4-mass-aware": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    },
+    "B4-train-only-baseline": {
+      "samples": 414,
+      "prediction_ids_unique": true,
+      "metric_scoring": "canonical JSON + shared COCO-caption PTB tokenizer"
+    }
+  }
+}

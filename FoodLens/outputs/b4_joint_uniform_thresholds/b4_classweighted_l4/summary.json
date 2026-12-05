@@ -1,0 +1,1761 @@
+{
+  "label": "b4_classweighted_l4",
+  "checkpoint": "FoodLens\\checkpoints\\b4_nutrition5k_student_pos_weight_cls4\\best.pt",
+  "split": "val",
+  "samples": 414,
+  "threshold_rule": "max validation ingredient F1; tie nearest 0.5",
+  "selected_threshold": 0.425,
+  "metrics": {
+    "json_valid_rate": 1.0,
+    "schema_compliance_rate": 1.0,
+    "ingredient_precision": 0.29497299542999583,
+    "ingredient_recall": 0.3995498030388295,
+    "ingredient_f1": 0.33938814531548755,
+    "item_weight_mae_g": 39.334772596430625,
+    "item_weight_mse_g2": 3231.6648934945306,
+    "item_weight_pairs": 3474,
+    "item_weight_absolute_error_quantiles_g": {
+      "median": 23.5,
+      "p90": 90.97000000000003,
+      "p99": 191.50799999999998,
+      "max": 370.0
+    },
+    "dish_mae": {
+      "total_weight_g": 52.09154589371981,
+      "total_calories_kcal": 92.23864734299518,
+      "protein_g": 9.06159420289855,
+      "fat_g": 6.590096618357489,
+      "carbohydrate_g": 7.206038647342996
+    },
+    "dish_mse": {
+      "total_weight_g": 5964.736690821256,
+      "total_calories_kcal": 16002.073188405797,
+      "protein_g": 191.18485507246376,
+      "fat_g": 100.71557971014492,
+      "carbohydrate_g": 115.31770531400966
+    },
+    "dish_absolute_error_quantiles": {
+      "total_weight_g": {
+        "median": 36.5,
+        "p90": 115.36999999999998,
+        "p99": 275.63300000000015,
+        "max": 557.8
+      },
+      "total_calories_kcal": {
+        "median": 65.6,
+        "p90": 199.60000000000002,
+        "p99": 394.60699999999997,
+        "max": 592.0
+      },
+      "protein_g": {
+        "median": 5.4,
+        "p90": 22.689999999999994,
+        "p99": 47.60100000000001,
+        "max": 75.3
+      },
+      "fat_g": {
+        "median": 3.5999999999999996,
+        "p90": 16.71999999999999,
+        "p99": 31.583000000000006,
+        "max": 60.8
+      },
+      "carbohydrate_g": {
+        "median": 4.4,
+        "p90": 16.57,
+        "p99": 33.72300000000001,
+        "max": 53.099999999999994
+      }
+    },
+    "samples": 414,
+    "BLEU-1": 0.5198828536127524,
+    "BLEU-2": 0.39783894198178293,
+    "BLEU-3": 0.3237821762530498,
+    "BLEU-4": 0.252135255951888,
+    "METEOR": 0.4045039098320379,
+    "ROUGE-L": 0.578179526295997,
+    "CIDEr-D": 0.14140086686110498,
+    "ingredient_threshold": 0.425
+  },
+  "threshold_scan": [
+    {
+      "threshold": 0.05,
+      "ingredient_precision": 0.0976314980006152,
+      "ingredient_recall": 0.8930782217220034,
+      "ingredient_f1": 0.17602040816326534
+    },
+    {
+      "threshold": 0.075,
+      "ingredient_precision": 0.11584943422369333,
+      "ingredient_recall": 0.8469330332020258,
+      "ingredient_f1": 0.203819068255688
+    },
+    {
+      "threshold": 0.1,
+      "ingredient_precision": 0.13075438757695487,
+      "ingredient_recall": 0.8007878446820484,
+      "ingredient_f1": 0.2248025276461295
+    },
+    {
+      "threshold": 0.125,
+      "ingredient_precision": 0.14443491314604331,
+      "ingredient_recall": 0.7580191333708497,
+      "ingredient_f1": 0.24263712510132399
+    },
+    {
+      "threshold": 0.15,
+      "ingredient_precision": 0.15820046965764428,
+      "ingredient_recall": 0.7203151378728193,
+      "ingredient_f1": 0.25942440210782325
+    },
+    {
+      "threshold": 0.175,
+      "ingredient_precision": 0.17023659526809465,
+      "ingredient_recall": 0.6842993809791784,
+      "ingredient_f1": 0.27264573991031393
+    },
+    {
+      "threshold": 0.2,
+      "ingredient_precision": 0.18077407174323473,
+      "ingredient_recall": 0.646595385481148,
+      "ingredient_f1": 0.2825525636296569
+    },
+    {
+      "threshold": 0.225,
+      "ingredient_precision": 0.19090909090909092,
+      "ingredient_recall": 0.614518851997749,
+      "ingredient_f1": 0.2913165266106443
+    },
+    {
+      "threshold": 0.25,
+      "ingredient_precision": 0.20046529662659945,
+      "ingredient_recall": 0.5818795723128869,
+      "ingredient_f1": 0.29819754866618603
+    },
+    {
+      "threshold": 0.275,
+      "ingredient_precision": 0.2113962592431492,
+      "ingredient_recall": 0.5469893078221723,
+      "ingredient_f1": 0.30494117647058827
+    },
+    {
+      "threshold": 0.3,
+      "ingredient_precision": 0.22473825176527878,
+      "ingredient_recall": 0.5194147439504784,
+      "ingredient_f1": 0.31373215499660095
+    },
+    {
+      "threshold": 0.325,
+      "ingredient_precision": 0.23897158322056833,
+      "ingredient_recall": 0.49690489589195275,
+      "ingredient_f1": 0.322733918128655
+    },
+    {
+      "threshold": 0.35,
+      "ingredient_precision": 0.25189451348893604,
+      "ingredient_recall": 0.46764209341586943,
+      "ingredient_f1": 0.3274231678486998
+    },
+    {
+      "threshold": 0.375,
+      "ingredient_precision": 0.26570372858582464,
+      "ingredient_recall": 0.44513224535734386,
+      "ingredient_f1": 0.3327724021876315
+    },
+    {
+      "threshold": 0.4,
+      "ingredient_precision": 0.27792304818827046,
+      "ingredient_recall": 0.41868317388857623,
+      "ingredient_f1": 0.33408172429277055
+    },
+    {
+      "threshold": 0.425,
+      "ingredient_precision": 0.29497299542999583,
+      "ingredient_recall": 0.3995498030388295,
+      "ingredient_f1": 0.33938814531548755
+    },
+    {
+      "threshold": 0.45,
+      "ingredient_precision": 0.3087621696801113,
+      "ingredient_recall": 0.37478897017445134,
+      "ingredient_f1": 0.3385866802236909
+    },
+    {
+      "threshold": 0.475,
+      "ingredient_precision": 0.3267119707266074,
+      "ingredient_recall": 0.3517163759144626,
+      "ingredient_f1": 0.33875338753387535
+    },
+    {
+      "threshold": 0.5,
+      "ingredient_precision": 0.3435114503816794,
+      "ingredient_recall": 0.32920652785593696,
+      "ingredient_f1": 0.33620689655172414
+    },
+    {
+      "threshold": 0.525,
+      "ingredient_precision": 0.351925630810093,
+      "ingredient_recall": 0.29825548677546426,
+      "ingredient_f1": 0.32287541882424614
+    },
+    {
+      "threshold": 0.55,
+      "ingredient_precision": 0.37144992526158443,
+      "ingredient_recall": 0.27968486212718063,
+      "ingredient_f1": 0.3191011235955056
+    },
+    {
+      "threshold": 0.575,
+      "ingredient_precision": 0.389267461669506,
+      "ingredient_recall": 0.25717501406865506,
+      "ingredient_f1": 0.3097255167739749
+    },
+    {
+      "threshold": 0.6,
+      "ingredient_precision": 0.4084372003835091,
+      "ingredient_recall": 0.23972988182329769,
+      "ingredient_f1": 0.302127659574468
+    },
+    {
+      "threshold": 0.625,
+      "ingredient_precision": 0.43231441048034935,
+      "ingredient_recall": 0.2228474957794035,
+      "ingredient_f1": 0.2940958039361307
+    },
+    {
+      "threshold": 0.65,
+      "ingredient_precision": 0.4670886075949367,
+      "ingredient_recall": 0.2076533483398987,
+      "ingredient_f1": 0.28749513050253217
+    },
+    {
+      "threshold": 0.675,
+      "ingredient_precision": 0.5022156573116692,
+      "ingredient_recall": 0.19133370849746764,
+      "ingredient_f1": 0.27709861450692747
+    },
+    {
+      "threshold": 0.7,
+      "ingredient_precision": 0.5342706502636204,
+      "ingredient_recall": 0.1710748452447946,
+      "ingredient_f1": 0.2591645353793691
+    },
+    {
+      "threshold": 0.725,
+      "ingredient_precision": 0.5753138075313807,
+      "ingredient_recall": 0.15475520540236354,
+      "ingredient_f1": 0.24390243902439024
+    },
+    {
+      "threshold": 0.75,
+      "ingredient_precision": 0.6167076167076168,
+      "ingredient_recall": 0.14124929656724816,
+      "ingredient_f1": 0.22985347985347984
+    },
+    {
+      "threshold": 0.775,
+      "ingredient_precision": 0.6676300578034682,
+      "ingredient_recall": 0.12999437253798538,
+      "ingredient_f1": 0.21761658031088085
+    },
+    {
+      "threshold": 0.8,
+      "ingredient_precision": 0.6933797909407665,
+      "ingredient_recall": 0.11198649409116489,
+      "ingredient_f1": 0.19282945736434107
+    },
+    {
+      "threshold": 0.825,
+      "ingredient_precision": 0.7702127659574468,
+      "ingredient_recall": 0.10185706246482837,
+      "ingredient_f1": 0.17992047713717693
+    },
+    {
+      "threshold": 0.85,
+      "ingredient_precision": 0.8181818181818182,
+      "ingredient_recall": 0.08610016882386044,
+      "ingredient_f1": 0.15580448065173116
+    },
+    {
+      "threshold": 0.875,
+      "ingredient_precision": 0.8445945945945946,
+      "ingredient_recall": 0.07034327518289252,
+      "ingredient_f1": 0.12987012987012986
+    },
+    {
+      "threshold": 0.9,
+      "ingredient_precision": 0.9166666666666666,
+      "ingredient_recall": 0.05571187394485087,
+      "ingredient_f1": 0.10503978779840849
+    }
+  ],
+  "item_loss_attribution": [
+    {
+      "ingredient": "oatmeal",
+      "train_occurrences": 4,
+      "val_positive_images": 6,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": 229.0792999267578,
+      "val_item_loss_contribution": 1.7455828189849854,
+      "share_of_val_item_loss": 0.4784053219100732
+    },
+    {
+      "ingredient": "cookies",
+      "train_occurrences": 2,
+      "val_positive_images": 3,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": 1060.102294921875,
+      "val_item_loss_contribution": 1.1595321893692017,
+      "share_of_val_item_loss": 0.3177886286958444
+    },
+    {
+      "ingredient": "celery root",
+      "train_occurrences": 3,
+      "val_positive_images": 2,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": 286.9166259765625,
+      "val_item_loss_contribution": 0.29969093203544617,
+      "share_of_val_item_loss": 0.08213516726597704
+    },
+    {
+      "ingredient": "cheese",
+      "train_occurrences": 7,
+      "val_positive_images": 23,
+      "item_log_std": 0.5295881295355039,
+      "mean_normalized_huber": 2.7739462852478027,
+      "val_item_loss_contribution": 0.03268281742930412,
+      "share_of_val_item_loss": 0.008957256924816743
+    },
+    {
+      "ingredient": "broccoli",
+      "train_occurrences": 259,
+      "val_positive_images": 52,
+      "item_log_std": 0.759990636246121,
+      "mean_normalized_huber": 0.509891927242279,
+      "val_item_loss_contribution": 0.015229186974465847,
+      "share_of_val_item_loss": 0.004173806030689797
+    },
+    {
+      "ingredient": "cheese pizza",
+      "train_occurrences": 166,
+      "val_positive_images": 61,
+      "item_log_std": 0.40325904835025367,
+      "mean_normalized_huber": 0.5429834723472595,
+      "val_item_loss_contribution": 0.0150039903819561,
+      "share_of_val_item_loss": 0.004112087247048627
+    },
+    {
+      "ingredient": "beef",
+      "train_occurrences": 107,
+      "val_positive_images": 49,
+      "item_log_std": 0.48259975479059647,
+      "mean_normalized_huber": 0.5071099400520325,
+      "val_item_loss_contribution": 0.012951758690178394,
+      "share_of_val_item_loss": 0.003549639821202708
+    },
+    {
+      "ingredient": "salmon",
+      "train_occurrences": 51,
+      "val_positive_images": 63,
+      "item_log_std": 0.549063611482543,
+      "mean_normalized_huber": 0.4089447855949402,
+      "val_item_loss_contribution": 0.012441343627870083,
+      "share_of_val_item_loss": 0.003409752283621795
+    },
+    {
+      "ingredient": "pizza",
+      "train_occurrences": 56,
+      "val_positive_images": 14,
+      "item_log_std": 0.41489784153241627,
+      "mean_normalized_huber": 1.195953607559204,
+      "val_item_loss_contribution": 0.012309960089623928,
+      "share_of_val_item_loss": 0.003373744491138546
+    },
+    {
+      "ingredient": "arugula",
+      "train_occurrences": 263,
+      "val_positive_images": 83,
+      "item_log_std": 0.8925054106787301,
+      "mean_normalized_huber": 0.2814054489135742,
+      "val_item_loss_contribution": 0.012065091170370579,
+      "share_of_val_item_loss": 0.0033066341868510144
+    },
+    {
+      "ingredient": "cauliflower",
+      "train_occurrences": 155,
+      "val_positive_images": 47,
+      "item_log_std": 0.692007917116367,
+      "mean_normalized_huber": 0.4210397005081177,
+      "val_item_loss_contribution": 0.011588729918003082,
+      "share_of_val_item_loss": 0.0031760796489592675
+    },
+    {
+      "ingredient": "spinach (cooked)",
+      "train_occurrences": 21,
+      "val_positive_images": 20,
+      "item_log_std": 0.17466135331268362,
+      "mean_normalized_huber": 1.1133023500442505,
+      "val_item_loss_contribution": 0.011451407335698605,
+      "share_of_val_item_loss": 0.003138444164994607
+    },
+    {
+      "ingredient": "scrambled eggs",
+      "train_occurrences": 132,
+      "val_positive_images": 33,
+      "item_log_std": 0.33423182430772985,
+      "mean_normalized_huber": 0.42965754866600037,
+      "val_item_loss_contribution": 0.011350939981639385,
+      "share_of_val_item_loss": 0.0031109094549038522
+    },
+    {
+      "ingredient": "wheat berry",
+      "train_occurrences": 205,
+      "val_positive_images": 38,
+      "item_log_std": 0.8144024338931909,
+      "mean_normalized_huber": 0.5042799711227417,
+      "val_item_loss_contribution": 0.011018033139407635,
+      "share_of_val_item_loss": 0.0030196709279821936
+    },
+    {
+      "ingredient": "cantaloupe",
+      "train_occurrences": 91,
+      "val_positive_images": 15,
+      "item_log_std": 0.33449265413647095,
+      "mean_normalized_huber": 0.9292564392089844,
+      "val_item_loss_contribution": 0.010273467749357224,
+      "share_of_val_item_loss": 0.0028156106902002412
+    },
+    {
+      "ingredient": "millet",
+      "train_occurrences": 95,
+      "val_positive_images": 45,
+      "item_log_std": 0.5558295831407352,
+      "mean_normalized_huber": 0.43511226773262024,
+      "val_item_loss_contribution": 0.010018358007073402,
+      "share_of_val_item_loss": 0.002745693722037909
+    },
+    {
+      "ingredient": "mixed greens",
+      "train_occurrences": 247,
+      "val_positive_images": 23,
+      "item_log_std": 0.6350847821015355,
+      "mean_normalized_huber": 0.5235162973403931,
+      "val_item_loss_contribution": 0.009686973877251148,
+      "share_of_val_item_loss": 0.002654872519182756
+    },
+    {
+      "ingredient": "roasted potatoes",
+      "train_occurrences": 108,
+      "val_positive_images": 30,
+      "item_log_std": 0.5236641981171595,
+      "mean_normalized_huber": 0.6000125408172607,
+      "val_item_loss_contribution": 0.009553204290568829,
+      "share_of_val_item_loss": 0.002618210791373276
+    },
+    {
+      "ingredient": "berries",
+      "train_occurrences": 121,
+      "val_positive_images": 14,
+      "item_log_std": 0.4352465307863863,
+      "mean_normalized_huber": 0.7811656594276428,
+      "val_item_loss_contribution": 0.009168347343802452,
+      "share_of_val_item_loss": 0.0025127344945716406
+    },
+    {
+      "ingredient": "watermelon",
+      "train_occurrences": 98,
+      "val_positive_images": 8,
+      "item_log_std": 0.3267843397785408,
+      "mean_normalized_huber": 0.971497118473053,
+      "val_item_loss_contribution": 0.008945531211793423,
+      "share_of_val_item_loss": 0.002451668114792238
+    },
+    {
+      "ingredient": "chicken",
+      "train_occurrences": 210,
+      "val_positive_images": 48,
+      "item_log_std": 0.6706376231699781,
+      "mean_normalized_huber": 0.32403644919395447,
+      "val_item_loss_contribution": 0.008916479535400867,
+      "share_of_val_item_loss": 0.002443706031042646
+    },
+    {
+      "ingredient": "tatsoi",
+      "train_occurrences": 8,
+      "val_positive_images": 12,
+      "item_log_std": 0.8986746728317347,
+      "mean_normalized_huber": 1.1585378646850586,
+      "val_item_loss_contribution": 0.008198635652661324,
+      "share_of_val_item_loss": 0.002246969256328697
+    },
+    {
+      "ingredient": "brown rice",
+      "train_occurrences": 106,
+      "val_positive_images": 74,
+      "item_log_std": 0.69387836521322,
+      "mean_normalized_huber": 0.22159799933433533,
+      "val_item_loss_contribution": 0.00817808136343956,
+      "share_of_val_item_loss": 0.002241336019541062
+    },
+    {
+      "ingredient": "mushroom",
+      "train_occurrences": 89,
+      "val_positive_images": 26,
+      "item_log_std": 1.0443296833714202,
+      "mean_normalized_huber": 0.5930706262588501,
+      "val_item_loss_contribution": 0.00814666599035263,
+      "share_of_val_item_loss": 0.0022327261263230956
+    },
+    {
+      "ingredient": "eggplant",
+      "train_occurrences": 37,
+      "val_positive_images": 46,
+      "item_log_std": 1.2209198007111215,
+      "mean_normalized_huber": 0.2961970269680023,
+      "val_item_loss_contribution": 0.007939798757433891,
+      "share_of_val_item_loss": 0.002176030801368716
+    },
+    {
+      "ingredient": "pasta",
+      "train_occurrences": 11,
+      "val_positive_images": 13,
+      "item_log_std": 0.31446190076792907,
+      "mean_normalized_huber": 1.19484281539917,
+      "val_item_loss_contribution": 0.007785165682435036,
+      "share_of_val_item_loss": 0.0021336510957379123
+    },
+    {
+      "ingredient": "chicken thighs",
+      "train_occurrences": 57,
+      "val_positive_images": 33,
+      "item_log_std": 0.9325653654184375,
+      "mean_normalized_huber": 0.4711303412914276,
+      "val_item_loss_contribution": 0.007589017041027546,
+      "share_of_val_item_loss": 0.002079893374870026
+    },
+    {
+      "ingredient": "walnuts",
+      "train_occurrences": 6,
+      "val_positive_images": 8,
+      "item_log_std": 0.4783444639589277,
+      "mean_normalized_huber": 1.6940267086029053,
+      "val_item_loss_contribution": 0.007476966828107834,
+      "share_of_val_item_loss": 0.002049184194188975
+    },
+    {
+      "ingredient": "grilled chicken",
+      "train_occurrences": 13,
+      "val_positive_images": 7,
+      "item_log_std": 0.19708736419340667,
+      "mean_normalized_huber": 1.8411778211593628,
+      "val_item_loss_contribution": 0.007467713672667742,
+      "share_of_val_item_loss": 0.00204664821665823
+    },
+    {
+      "ingredient": "caesar salad",
+      "train_occurrences": 119,
+      "val_positive_images": 39,
+      "item_log_std": 0.43793784624102505,
+      "mean_normalized_huber": 0.34570014476776123,
+      "val_item_loss_contribution": 0.0071266149170696735,
+      "share_of_val_item_loss": 0.001953164562831993
+    },
+    {
+      "ingredient": "sweet potato",
+      "train_occurrences": 137,
+      "val_positive_images": 28,
+      "item_log_std": 0.43255312093558745,
+      "mean_normalized_huber": 0.2657962739467621,
+      "val_item_loss_contribution": 0.006860401947051287,
+      "share_of_val_item_loss": 0.0018802045747792126
+    },
+    {
+      "ingredient": "brussels sprouts",
+      "train_occurrences": 112,
+      "val_positive_images": 20,
+      "item_log_std": 0.4564444154918361,
+      "mean_normalized_huber": 0.390304833650589,
+      "val_item_loss_contribution": 0.00651559280231595,
+      "share_of_val_item_loss": 0.0017857040285487193
+    },
+    {
+      "ingredient": "ground turkey",
+      "train_occurrences": 7,
+      "val_positive_images": 3,
+      "item_log_std": 0.2899150564786341,
+      "mean_normalized_huber": 2.352757453918457,
+      "val_item_loss_contribution": 0.006020046770572662,
+      "share_of_val_item_loss": 0.0016498915902851147
+    },
+    {
+      "ingredient": "turkey bacon",
+      "train_occurrences": 16,
+      "val_positive_images": 4,
+      "item_log_std": 0.4149585231250507,
+      "mean_normalized_huber": 1.1479575634002686,
+      "val_item_loss_contribution": 0.0056236484088003635,
+      "share_of_val_item_loss": 0.0015412521812546267
+    },
+    {
+      "ingredient": "squash",
+      "train_occurrences": 136,
+      "val_positive_images": 34,
+      "item_log_std": 1.0923799944118024,
+      "mean_normalized_huber": 0.3265015780925751,
+      "val_item_loss_contribution": 0.005601188167929649,
+      "share_of_val_item_loss": 0.0015350965874626461
+    },
+    {
+      "ingredient": "spinach (raw)",
+      "train_occurrences": 216,
+      "val_positive_images": 35,
+      "item_log_std": 0.9601069484403021,
+      "mean_normalized_huber": 0.33912092447280884,
+      "val_item_loss_contribution": 0.005438559222966433,
+      "share_of_val_item_loss": 0.0014905254838055515
+    },
+    {
+      "ingredient": "chard",
+      "train_occurrences": 115,
+      "val_positive_images": 34,
+      "item_log_std": 0.8004724748245015,
+      "mean_normalized_huber": 0.2829987704753876,
+      "val_item_loss_contribution": 0.005349940620362759,
+      "share_of_val_item_loss": 0.0014662381164891824
+    },
+    {
+      "ingredient": "fish",
+      "train_occurrences": 142,
+      "val_positive_images": 18,
+      "item_log_std": 0.587150913788875,
+      "mean_normalized_huber": 0.629116952419281,
+      "val_item_loss_contribution": 0.005102355964481831,
+      "share_of_val_item_loss": 0.001398383520472029
+    },
+    {
+      "ingredient": "turnips",
+      "train_occurrences": 12,
+      "val_positive_images": 6,
+      "item_log_std": 0.1743709479058823,
+      "mean_normalized_huber": 1.8290009498596191,
+      "val_item_loss_contribution": 0.004961191676557064,
+      "share_of_val_item_loss": 0.0013596951546882023
+    },
+    {
+      "ingredient": "pork",
+      "train_occurrences": 126,
+      "val_positive_images": 16,
+      "item_log_std": 0.5813319849763572,
+      "mean_normalized_huber": 0.5734771490097046,
+      "val_item_loss_contribution": 0.004396179225295782,
+      "share_of_val_item_loss": 0.001204844315937378
+    },
+    {
+      "ingredient": "sausage",
+      "train_occurrences": 74,
+      "val_positive_images": 11,
+      "item_log_std": 0.4727682868073836,
+      "mean_normalized_huber": 0.452201247215271,
+      "val_item_loss_contribution": 0.0040921494364738464,
+      "share_of_val_item_loss": 0.001121520014500804
+    },
+    {
+      "ingredient": "olives",
+      "train_occurrences": 145,
+      "val_positive_images": 28,
+      "item_log_std": 0.8347450465737776,
+      "mean_normalized_huber": 0.27065208554267883,
+      "val_item_loss_contribution": 0.004081364721059799,
+      "share_of_val_item_loss": 0.0011185642880848178
+    },
+    {
+      "ingredient": "cucumbers",
+      "train_occurrences": 226,
+      "val_positive_images": 51,
+      "item_log_std": 0.8568977820888417,
+      "mean_normalized_huber": 0.14367812871932983,
+      "val_item_loss_contribution": 0.004000364802777767,
+      "share_of_val_item_loss": 0.0010963649449434033
+    },
+    {
+      "ingredient": "tofu",
+      "train_occurrences": 51,
+      "val_positive_images": 16,
+      "item_log_std": 0.4246014373076864,
+      "mean_normalized_huber": 0.5185593366622925,
+      "val_item_loss_contribution": 0.0039824796840548515,
+      "share_of_val_item_loss": 0.0010914632376815205
+    },
+    {
+      "ingredient": "bell peppers",
+      "train_occurrences": 106,
+      "val_positive_images": 26,
+      "item_log_std": 0.9673688880957462,
+      "mean_normalized_huber": 0.2637947201728821,
+      "val_item_loss_contribution": 0.003708574455231428,
+      "share_of_val_item_loss": 0.001016395061171673
+    },
+    {
+      "ingredient": "cherry tomatoes",
+      "train_occurrences": 311,
+      "val_positive_images": 54,
+      "item_log_std": 1.2014743335296667,
+      "mean_normalized_huber": 0.13176099956035614,
+      "val_item_loss_contribution": 0.0035203329753130674,
+      "share_of_val_item_loss": 0.0009648044263317076
+    },
+    {
+      "ingredient": "corn on the cob",
+      "train_occurrences": 88,
+      "val_positive_images": 15,
+      "item_log_std": 0.4831038926395067,
+      "mean_normalized_huber": 0.4118553102016449,
+      "val_item_loss_contribution": 0.0033304274547845125,
+      "share_of_val_item_loss": 0.0009127577341364948
+    },
+    {
+      "ingredient": "bacon",
+      "train_occurrences": 140,
+      "val_positive_images": 18,
+      "item_log_std": 0.5075606393956493,
+      "mean_normalized_huber": 0.25379258394241333,
+      "val_item_loss_contribution": 0.0033190224785357714,
+      "share_of_val_item_loss": 0.0009096320151649777
+    },
+    {
+      "ingredient": "cottage cheese",
+      "train_occurrences": 8,
+      "val_positive_images": 2,
+      "item_log_std": 0.35758372790025494,
+      "mean_normalized_huber": 1.444406270980835,
+      "val_item_loss_contribution": 0.0032836743630468845,
+      "share_of_val_item_loss": 0.0008999442900192819
+    },
+    {
+      "ingredient": "white rice",
+      "train_occurrences": 195,
+      "val_positive_images": 13,
+      "item_log_std": 1.0086221990440278,
+      "mean_normalized_huber": 0.4207598865032196,
+      "val_item_loss_contribution": 0.0032836073078215122,
+      "share_of_val_item_loss": 0.000899925912445711
+    },
+    {
+      "ingredient": "honeydew melons",
+      "train_occurrences": 52,
+      "val_positive_images": 5,
+      "item_log_std": 0.4741358741655918,
+      "mean_normalized_huber": 0.7050050497055054,
+      "val_item_loss_contribution": 0.0032529584132134914,
+      "share_of_val_item_loss": 0.0008915260851034231
+    },
+    {
+      "ingredient": "country rice",
+      "train_occurrences": 29,
+      "val_positive_images": 8,
+      "item_log_std": 0.9288911966625648,
+      "mean_normalized_huber": 0.84205561876297,
+      "val_item_loss_contribution": 0.003154262900352478,
+      "share_of_val_item_loss": 0.0008644769768698715
+    },
+    {
+      "ingredient": "mustard greens",
+      "train_occurrences": 81,
+      "val_positive_images": 15,
+      "item_log_std": 0.6548634424783284,
+      "mean_normalized_huber": 0.4475640058517456,
+      "val_item_loss_contribution": 0.0030239084735512733,
+      "share_of_val_item_loss": 0.0008287512290921205
+    },
+    {
+      "ingredient": "bok choy",
+      "train_occurrences": 86,
+      "val_positive_images": 36,
+      "item_log_std": 1.3355972632253306,
+      "mean_normalized_huber": 0.15849503874778748,
+      "val_item_loss_contribution": 0.0028909272514283657,
+      "share_of_val_item_loss": 0.0007923055653941371
+    },
+    {
+      "ingredient": "blueberries",
+      "train_occurrences": 66,
+      "val_positive_images": 13,
+      "item_log_std": 0.43099450012941165,
+      "mean_normalized_huber": 0.46193090081214905,
+      "val_item_loss_contribution": 0.002850039629265666,
+      "share_of_val_item_loss": 0.0007810996484762231
+    },
+    {
+      "ingredient": "snow peas",
+      "train_occurrences": 14,
+      "val_positive_images": 6,
+      "item_log_std": 0.2645194008246631,
+      "mean_normalized_huber": 1.2910789251327515,
+      "val_item_loss_contribution": 0.0028206072747707367,
+      "share_of_val_item_loss": 0.0007730332337100045
+    },
+    {
+      "ingredient": "jalapenos",
+      "train_occurrences": 11,
+      "val_positive_images": 6,
+      "item_log_std": 0.20172468439461055,
+      "mean_normalized_huber": 1.087192177772522,
+      "val_item_loss_contribution": 0.002801139373332262,
+      "share_of_val_item_loss": 0.0007676977391386253
+    },
+    {
+      "ingredient": "kale",
+      "train_occurrences": 121,
+      "val_positive_images": 24,
+      "item_log_std": 0.955236133368257,
+      "mean_normalized_huber": 0.173635795712471,
+      "val_item_loss_contribution": 0.002672320930287242,
+      "share_of_val_item_loss": 0.0007323929526554826
+    },
+    {
+      "ingredient": "bagels",
+      "train_occurrences": 17,
+      "val_positive_images": 3,
+      "item_log_std": 0.3011122418650613,
+      "mean_normalized_huber": 0.7459666132926941,
+      "val_item_loss_contribution": 0.002615278819575906,
+      "share_of_val_item_loss": 0.0007167596357824655
+    },
+    {
+      "ingredient": "white beans",
+      "train_occurrences": 15,
+      "val_positive_images": 8,
+      "item_log_std": 0.392452783873743,
+      "mean_normalized_huber": 0.8356166481971741,
+      "val_item_loss_contribution": 0.002586343791335821,
+      "share_of_val_item_loss": 0.0007088295213535643
+    },
+    {
+      "ingredient": "quinoa",
+      "train_occurrences": 107,
+      "val_positive_images": 11,
+      "item_log_std": 1.0550823098030797,
+      "mean_normalized_huber": 0.49485310912132263,
+      "val_item_loss_contribution": 0.0022044754587113857,
+      "share_of_val_item_loss": 0.0006041723027962205
+    },
+    {
+      "ingredient": "lettuce",
+      "train_occurrences": 112,
+      "val_positive_images": 19,
+      "item_log_std": 0.8834750321150204,
+      "mean_normalized_huber": 0.18965767323970795,
+      "val_item_loss_contribution": 0.0021313910838216543,
+      "share_of_val_item_loss": 0.0005841423428794237
+    },
+    {
+      "ingredient": "cranberries",
+      "train_occurrences": 17,
+      "val_positive_images": 3,
+      "item_log_std": 0.19815689422966848,
+      "mean_normalized_huber": 1.5888575315475464,
+      "val_item_loss_contribution": 0.0020624687895178795,
+      "share_of_val_item_loss": 0.0005652530687444095
+    },
+    {
+      "ingredient": "figs",
+      "train_occurrences": 29,
+      "val_positive_images": 8,
+      "item_log_std": 0.4271066637070273,
+      "mean_normalized_huber": 0.44506436586380005,
+      "val_item_loss_contribution": 0.0018060223665088415,
+      "share_of_val_item_loss": 0.0004949697615200269
+    },
+    {
+      "ingredient": "carrot",
+      "train_occurrences": 297,
+      "val_positive_images": 15,
+      "item_log_std": 1.1355253479153242,
+      "mean_normalized_huber": 0.15497754514217377,
+      "val_item_loss_contribution": 0.0017299503087997437,
+      "share_of_val_item_loss": 0.0004741209786030156
+    },
+    {
+      "ingredient": "radishes",
+      "train_occurrences": 59,
+      "val_positive_images": 14,
+      "item_log_std": 0.6155629536066314,
+      "mean_normalized_huber": 0.19895921647548676,
+      "val_item_loss_contribution": 0.0016058346955105662,
+      "share_of_val_item_loss": 0.0004401050789940806
+    },
+    {
+      "ingredient": "cream cheese",
+      "train_occurrences": 15,
+      "val_positive_images": 2,
+      "item_log_std": 0.2568762884905548,
+      "mean_normalized_huber": 0.7910853624343872,
+      "val_item_loss_contribution": 0.0014816714683547616,
+      "share_of_val_item_loss": 0.0004060761300316898
+    },
+    {
+      "ingredient": "egg whites",
+      "train_occurrences": 20,
+      "val_positive_images": 4,
+      "item_log_std": 0.559867308619992,
+      "mean_normalized_huber": 0.32766643166542053,
+      "val_item_loss_contribution": 0.0013614066410809755,
+      "share_of_val_item_loss": 0.00037311560087167526
+    },
+    {
+      "ingredient": "tomatoes",
+      "train_occurrences": 86,
+      "val_positive_images": 28,
+      "item_log_std": 1.031548623897843,
+      "mean_normalized_huber": 0.09022241085767746,
+      "val_item_loss_contribution": 0.0013213293859735131,
+      "share_of_val_item_loss": 0.000362131778206586
+    },
+    {
+      "ingredient": "pineapple",
+      "train_occurrences": 116,
+      "val_positive_images": 16,
+      "item_log_std": 0.9551923771566608,
+      "mean_normalized_huber": 0.12490437924861908,
+      "val_item_loss_contribution": 0.0011293160496279597,
+      "share_of_val_item_loss": 0.00030950740485325746
+    },
+    {
+      "ingredient": "raspberries",
+      "train_occurrences": 23,
+      "val_positive_images": 2,
+      "item_log_std": 0.9716725780965568,
+      "mean_normalized_huber": 0.8412463068962097,
+      "val_item_loss_contribution": 0.0010487721301615238,
+      "share_of_val_item_loss": 0.0002874330355932271
+    },
+    {
+      "ingredient": "chickpeas",
+      "train_occurrences": 22,
+      "val_positive_images": 2,
+      "item_log_std": 0.7025516556514207,
+      "mean_normalized_huber": 0.7629272937774658,
+      "val_item_loss_contribution": 0.0009828370530158281,
+      "share_of_val_item_loss": 0.00026936245683638875
+    },
+    {
+      "ingredient": "zucchini",
+      "train_occurrences": 91,
+      "val_positive_images": 6,
+      "item_log_std": 1.0291303665398472,
+      "mean_normalized_huber": 0.26673877239227295,
+      "val_item_loss_contribution": 0.0008104204316623509,
+      "share_of_val_item_loss": 0.00022210888150089105
+    },
+    {
+      "ingredient": "hash browns",
+      "train_occurrences": 19,
+      "val_positive_images": 5,
+      "item_log_std": 0.4447721246432813,
+      "mean_normalized_huber": 0.1557951718568802,
+      "val_item_loss_contribution": 0.0007453967700712383,
+      "share_of_val_item_loss": 0.00020428809097927246
+    },
+    {
+      "ingredient": "lentils",
+      "train_occurrences": 10,
+      "val_positive_images": 4,
+      "item_log_std": 0.7234285703736062,
+      "mean_normalized_huber": 0.20446741580963135,
+      "val_item_loss_contribution": 0.0007143693510442972,
+      "share_of_val_item_loss": 0.000195784522872287
+    },
+    {
+      "ingredient": "bulgur",
+      "train_occurrences": 14,
+      "val_positive_images": 15,
+      "item_log_std": 0.7856993446974093,
+      "mean_normalized_huber": 0.09770559519529343,
+      "val_item_loss_contribution": 0.0007131691672839224,
+      "share_of_val_item_loss": 0.00019545559302032662
+    },
+    {
+      "ingredient": "strawberries",
+      "train_occurrences": 51,
+      "val_positive_images": 5,
+      "item_log_std": 0.4024185579581107,
+      "mean_normalized_huber": 0.2008982002735138,
+      "val_item_loss_contribution": 0.0006957967998459935,
+      "share_of_val_item_loss": 0.00019069441357579293
+    },
+    {
+      "ingredient": "yam",
+      "train_occurrences": 75,
+      "val_positive_images": 3,
+      "item_log_std": 0.3707720989185982,
+      "mean_normalized_huber": 0.3399740755558014,
+      "val_item_loss_contribution": 0.0006723101250827312,
+      "share_of_val_item_loss": 0.00018425750890503704
+    },
+    {
+      "ingredient": "fried rice",
+      "train_occurrences": 16,
+      "val_positive_images": 7,
+      "item_log_std": 0.6509236980666385,
+      "mean_normalized_huber": 0.1701592057943344,
+      "val_item_loss_contribution": 0.0006259349174797535,
+      "share_of_val_item_loss": 0.00017154763007221847
+    },
+    {
+      "ingredient": "artichokes",
+      "train_occurrences": 27,
+      "val_positive_images": 9,
+      "item_log_std": 1.0828262487721259,
+      "mean_normalized_huber": 0.1680552363395691,
+      "val_item_loss_contribution": 0.0005896395305171609,
+      "share_of_val_item_loss": 0.0001616002897943241
+    },
+    {
+      "ingredient": "parmesan cheese",
+      "train_occurrences": 45,
+      "val_positive_images": 16,
+      "item_log_std": 0.8499569152834161,
+      "mean_normalized_huber": 0.06758726388216019,
+      "val_item_loss_contribution": 0.0005403923569247127,
+      "share_of_val_item_loss": 0.00014810330203790466
+    },
+    {
+      "ingredient": "granola",
+      "train_occurrences": 28,
+      "val_positive_images": 2,
+      "item_log_std": 0.38052608472153887,
+      "mean_normalized_huber": 0.3602113127708435,
+      "val_item_loss_contribution": 0.000497186032589525,
+      "share_of_val_item_loss": 0.0001362619071311046
+    },
+    {
+      "ingredient": "chicken apple sausage",
+      "train_occurrences": 35,
+      "val_positive_images": 4,
+      "item_log_std": 0.6509720763214578,
+      "mean_normalized_huber": 0.15579213201999664,
+      "val_item_loss_contribution": 0.00047886648098938167,
+      "share_of_val_item_loss": 0.00013124113648350455
+    },
+    {
+      "ingredient": "apple",
+      "train_occurrences": 137,
+      "val_positive_images": 15,
+      "item_log_std": 1.4477398962811405,
+      "mean_normalized_huber": 0.056361325085163116,
+      "val_item_loss_contribution": 0.00039051141357049346,
+      "share_of_val_item_loss": 0.00010702599526465471
+    },
+    {
+      "ingredient": "green beans",
+      "train_occurrences": 101,
+      "val_positive_images": 12,
+      "item_log_std": 0.5546707474049899,
+      "mean_normalized_huber": 0.05928151309490204,
+      "val_item_loss_contribution": 0.00036620727041736245,
+      "share_of_val_item_loss": 0.00010036505010498413
+    },
+    {
+      "ingredient": "feta cheese",
+      "train_occurrences": 11,
+      "val_positive_images": 5,
+      "item_log_std": 0.38752879235499854,
+      "mean_normalized_huber": 0.13634487986564636,
+      "val_item_loss_contribution": 0.00036603890475817025,
+      "share_of_val_item_loss": 0.00010031890676162143
+    },
+    {
+      "ingredient": "couscous",
+      "train_occurrences": 22,
+      "val_positive_images": 2,
+      "item_log_std": 0.3555118970585049,
+      "mean_normalized_huber": 0.37225255370140076,
+      "val_item_loss_contribution": 0.00026785332011058927,
+      "share_of_val_item_loss": 7.340955263680935e-05
+    },
+    {
+      "ingredient": "avocado",
+      "train_occurrences": 41,
+      "val_positive_images": 6,
+      "item_log_std": 0.4513991692253334,
+      "mean_normalized_huber": 0.06428059190511703,
+      "val_item_loss_contribution": 0.00023591009085066617,
+      "share_of_val_item_loss": 6.465499186161406e-05
+    },
+    {
+      "ingredient": "beets",
+      "train_occurrences": 3,
+      "val_positive_images": 1,
+      "item_log_std": 0.36448520874317597,
+      "mean_normalized_huber": 0.3696819245815277,
+      "val_item_loss_contribution": 0.00022323787561617792,
+      "share_of_val_item_loss": 6.118196546456562e-05
+    },
+    {
+      "ingredient": "lime",
+      "train_occurrences": 18,
+      "val_positive_images": 3,
+      "item_log_std": 0.2762884670270125,
+      "mean_normalized_huber": 0.17607925832271576,
+      "val_item_loss_contribution": 0.00019259420514572412,
+      "share_of_val_item_loss": 5.2783569882024226e-05
+    },
+    {
+      "ingredient": "blue cheese",
+      "train_occurrences": 6,
+      "val_positive_images": 3,
+      "item_log_std": 0.46312680386401656,
+      "mean_normalized_huber": 0.06560910493135452,
+      "val_item_loss_contribution": 0.00010304584429832175,
+      "share_of_val_item_loss": 2.8241387218567675e-05
+    },
+    {
+      "ingredient": "pears",
+      "train_occurrences": 53,
+      "val_positive_images": 2,
+      "item_log_std": 1.5845380599286096,
+      "mean_normalized_huber": 0.052563391625881195,
+      "val_item_loss_contribution": 6.771451444365084e-05,
+      "share_of_val_item_loss": 1.8558262448547694e-05
+    },
+    {
+      "ingredient": "rice noodles",
+      "train_occurrences": 17,
+      "val_positive_images": 1,
+      "item_log_std": 0.43249170396790015,
+      "mean_normalized_huber": 0.08297272026538849,
+      "val_item_loss_contribution": 3.083341653109528e-05,
+      "share_of_val_item_loss": 8.450398572164733e-06
+    },
+    {
+      "ingredient": "cabbage",
+      "train_occurrences": 64,
+      "val_positive_images": 1,
+      "item_log_std": 0.49490395641278506,
+      "mean_normalized_huber": 0.07030407339334488,
+      "val_item_loss_contribution": 2.6125631848117337e-05,
+      "share_of_val_item_loss": 7.16015371970165e-06
+    },
+    {
+      "ingredient": "onions",
+      "train_occurrences": 5,
+      "val_positive_images": 1,
+      "item_log_std": 0.23468948480143834,
+      "mean_normalized_huber": 0.05014403909444809,
+      "val_item_loss_contribution": 2.4845305233611725e-05,
+      "share_of_val_item_loss": 6.8092594169502316e-06
+    },
+    {
+      "ingredient": "almonds",
+      "train_occurrences": 104,
+      "val_positive_images": 0,
+      "item_log_std": 0.7962735773907466,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "asparagus",
+      "train_occurrences": 34,
+      "val_positive_images": 0,
+      "item_log_std": 0.4700708575403709,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "baby carrots",
+      "train_occurrences": 3,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "banana with peel",
+      "train_occurrences": 1,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "black beans",
+      "train_occurrences": 11,
+      "val_positive_images": 0,
+      "item_log_std": 0.8821063570982499,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "blackberries",
+      "train_occurrences": 25,
+      "val_positive_images": 0,
+      "item_log_std": 1.0968156071957917,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "brownies",
+      "train_occurrences": 12,
+      "val_positive_images": 0,
+      "item_log_std": 0.2824494689517696,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "celery",
+      "train_occurrences": 12,
+      "val_positive_images": 0,
+      "item_log_std": 0.21484677823883205,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "cereal",
+      "train_occurrences": 3,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "chayote squash",
+      "train_occurrences": 16,
+      "val_positive_images": 0,
+      "item_log_std": 0.2772988552551203,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "chia seeds",
+      "train_occurrences": 17,
+      "val_positive_images": 0,
+      "item_log_std": 0.5953644032062465,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "chicken breast",
+      "train_occurrences": 39,
+      "val_positive_images": 0,
+      "item_log_std": 0.41563110344470566,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "chicken salad",
+      "train_occurrences": 5,
+      "val_positive_images": 0,
+      "item_log_std": 0.3496727283054535,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "chilaquiles",
+      "train_occurrences": 4,
+      "val_positive_images": 0,
+      "item_log_std": 0.6259990978254288,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "chili",
+      "train_occurrences": 9,
+      "val_positive_images": 0,
+      "item_log_std": 0.23297294448217284,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "cod",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "corn",
+      "train_occurrences": 33,
+      "val_positive_images": 0,
+      "item_log_std": 0.745447940487237,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "croutons",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "eggs",
+      "train_occurrences": 23,
+      "val_positive_images": 0,
+      "item_log_std": 0.9293928071367128,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "frozen yogurt",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.12209848025602099,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "fruit salad",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "garden salad",
+      "train_occurrences": 8,
+      "val_positive_images": 0,
+      "item_log_std": 0.46195888605416496,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "goat cheese",
+      "train_occurrences": 4,
+      "val_positive_images": 0,
+      "item_log_std": 0.24744521483661835,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "grapefruit juice",
+      "train_occurrences": 3,
+      "val_positive_images": 0,
+      "item_log_std": 0.0181015599315531,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "grapes",
+      "train_occurrences": 106,
+      "val_positive_images": 0,
+      "item_log_std": 0.5165093874212612,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "greek salad",
+      "train_occurrences": 5,
+      "val_positive_images": 0,
+      "item_log_std": 0.3069020610854668,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "greek yogurt",
+      "train_occurrences": 16,
+      "val_positive_images": 0,
+      "item_log_std": 0.19918817086361715,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "hominy",
+      "train_occurrences": 9,
+      "val_positive_images": 0,
+      "item_log_std": 0.24960550982854068,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "ice cream cones",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "jicama",
+      "train_occurrences": 18,
+      "val_positive_images": 0,
+      "item_log_std": 0.29424364881748505,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "kimchi",
+      "train_occurrences": 8,
+      "val_positive_images": 0,
+      "item_log_std": 0.2724572921517034,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "mandarin oranges",
+      "train_occurrences": 23,
+      "val_positive_images": 0,
+      "item_log_std": 0.0077239125949070285,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "mangos",
+      "train_occurrences": 18,
+      "val_positive_images": 0,
+      "item_log_std": 0.5175073924138803,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "mozzarella cheese",
+      "train_occurrences": 1,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "nopales",
+      "train_occurrences": 12,
+      "val_positive_images": 0,
+      "item_log_std": 0.3103660605421451,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "orange",
+      "train_occurrences": 13,
+      "val_positive_images": 0,
+      "item_log_std": 1.1724808436815106,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "orange with peel",
+      "train_occurrences": 1,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "parsnips",
+      "train_occurrences": 6,
+      "val_positive_images": 0,
+      "item_log_std": 0.3465735902799725,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "pasta salad",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "pecans",
+      "train_occurrences": 7,
+      "val_positive_images": 0,
+      "item_log_std": 0.13718515328256053,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "pepperoni pizza",
+      "train_occurrences": 49,
+      "val_positive_images": 0,
+      "item_log_std": 0.3531661012697396,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "potatoes",
+      "train_occurrences": 41,
+      "val_positive_images": 0,
+      "item_log_std": 0.39817041333568215,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "pumpkin seeds",
+      "train_occurrences": 12,
+      "val_positive_images": 0,
+      "item_log_std": 0.258007607798931,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "raisins",
+      "train_occurrences": 5,
+      "val_positive_images": 0,
+      "item_log_std": 0.08747568038593174,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "steak",
+      "train_occurrences": 55,
+      "val_positive_images": 0,
+      "item_log_std": 0.6085319685109856,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "succotash",
+      "train_occurrences": 2,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "sun dried tomatoes",
+      "train_occurrences": 5,
+      "val_positive_images": 0,
+      "item_log_std": 0.3472268158026218,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "sunflower seeds",
+      "train_occurrences": 1,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "tempeh",
+      "train_occurrences": 3,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "tomatillo",
+      "train_occurrences": 33,
+      "val_positive_images": 0,
+      "item_log_std": 0.45743060883266934,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "tortilla chips",
+      "train_occurrences": 1,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "tuna",
+      "train_occurrences": 16,
+      "val_positive_images": 0,
+      "item_log_std": 0.3934920519648833,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "waffles",
+      "train_occurrences": 11,
+      "val_positive_images": 0,
+      "item_log_std": 0.2500197191546259,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "wheat bread",
+      "train_occurrences": 1,
+      "val_positive_images": 0,
+      "item_log_std": 0.001,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "wild rice",
+      "train_occurrences": 12,
+      "val_positive_images": 0,
+      "item_log_std": 0.3450374784874228,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    },
+    {
+      "ingredient": "yogurt",
+      "train_occurrences": 6,
+      "val_positive_images": 0,
+      "item_log_std": 0.48051381852539765,
+      "mean_normalized_huber": null,
+      "val_item_loss_contribution": 0.0,
+      "share_of_val_item_loss": 0.0
+    }
+  ],
+  "ingredient_frequency_group_metrics": {
+    "rare_lt5": {
+      "train_frequency_range": [
+        0,
+        5
+      ],
+      "ingredient_classes": 23,
+      "val_positive_items": 12,
+      "precision_micro": 1.0,
+      "recall_micro": 0.16666666666666666,
+      "f1_micro": 0.2857142857142857,
+      "weight_pairs_union": 12,
+      "item_weight_mae_g": 70.75,
+      "item_weight_mse_g2": 11898.203333333333
+    },
+    "low_5_19": {
+      "train_frequency_range": [
+        5,
+        20
+      ],
+      "ingredient_classes": 49,
+      "val_positive_items": 150,
+      "precision_micro": 0.16666666666666666,
+      "recall_micro": 0.04666666666666667,
+      "f1_micro": 0.07291666666666667,
+      "weight_pairs_union": 185,
+      "item_weight_mae_g": 35.32648648648649,
+      "item_weight_mse_g2": 2352.7567567567567
+    },
+    "medium_20_99": {
+      "train_frequency_range": [
+        20,
+        100
+      ],
+      "ingredient_classes": 44,
+      "val_positive_items": 503,
+      "precision_micro": 0.23828920570264767,
+      "recall_micro": 0.23260437375745527,
+      "f1_micro": 0.23541247484909458,
+      "weight_pairs_union": 877,
+      "item_weight_mae_g": 41.7618015963512,
+      "item_weight_mse_g2": 3879.9622006841505
+    },
+    "frequent_ge100": {
+      "train_frequency_range": [
+        100,
+        null
+      ],
+      "ingredient_classes": 35,
+      "val_positive_items": 1078,
+      "precision_micro": 0.31196581196581197,
+      "recall_micro": 0.5417439703153989,
+      "f1_micro": 0.39593220338983054,
+      "weight_pairs_union": 2366,
+      "item_weight_mae_g": 38.42451394759087,
+      "item_weight_mse_g2": 3017.632155536771
+    },
+    "unseen_from_train": {
+      "train_frequency_range": [
+        null,
+        null
+      ],
+      "ingredient_classes": 5,
+      "val_positive_items": 34,
+      "precision_micro": 0.0,
+      "recall_micro": 0.0,
+      "f1_micro": 0.0,
+      "weight_pairs_union": 34,
+      "item_weight_mae_g": 50.79705882352941,
+      "item_weight_mse_g2": 3127.0844117647057
+    }
+  },
+  "rare_class_attribution": {
+    "train_occurrences_lt_2": {
+      "ingredient_classes": 6,
+      "val_positive_pairs": 0,
+      "share_of_val_item_loss": 0.0
+    },
+    "train_occurrences_lt_5": {
+      "ingredient_classes": 23,
+      "val_positive_pairs": 12,
+      "share_of_val_item_loss": 0.8783902998373592
+    },
+    "train_occurrences_lt_10": {
+      "ingredient_classes": 41,
+      "val_positive_pairs": 64,
+      "share_of_val_item_loss": 0.8942285967396335
+    }
+  },
+  "loss_components": {
+    "classification": 0.23824238777160645,
+    "item_mass": 3.6487529277801514,
+    "dish_nutrition": 0.10913557559251785,
+    "lambda_weighted_total": 4.710858054459095,
+    "classification_loss_kind": "bce_pos_weight"
+  },
+  "normalization": {
+    "item_scale_mode": "class",
+    "std_minimum": 0.001,
+    "classes_at_std_floor": 18,
+    "train_occurrences_1": 6,
+    "train_occurrences_le_2": 14,
+    "train_occurrences_le_5": 28,
+    "item_log_std_min": 0.001,
+    "item_log_std_median": 0.4352465307863863,
+    "item_log_std_max": 1.5845380599286096
+  },
+  "val_item_huber_loss": 3.6487529277801514,
+  "protocol": "val only; train-only vocabulary/scales; attribution reproduces the trainer's per-batch presence normalization and sample-weighted aggregation; no clipping; exact-name matching; missing and extra ingredient weights are penalized"
+}

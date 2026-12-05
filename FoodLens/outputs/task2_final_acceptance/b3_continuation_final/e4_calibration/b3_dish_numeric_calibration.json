@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "source_split": "validation",
+  "source_samples": 414,
+  "method": "per-field multiplicative aggregate calibration: target_sum / predicted_sum",
+  "applies_to": [
+    "total_weight_g",
+    "total_calories_kcal",
+    "protein_g",
+    "fat_g",
+    "carbohydrate_g"
+  ],
+  "does_not_apply_to": [
+    "items[*].weight_g"
+  ],
+  "scales": {
+    "total_weight_g": 1.1984667964566385,
+    "total_calories_kcal": 1.363285061738007,
+    "protein_g": 1.3219268490001015,
+    "fat_g": 1.6607305691144159,
+    "carbohydrate_g": 1.199549965725866
+  },
+  "crossfit_evidence_file": "diagnostic.json",
+  "fit_on_full_validation_after_5fold_oof_diagnostic": true,
+  "source_prediction_file": "cloud_results\\FoodLens_B3_Continue2_Stable_Results\\outputs\\qwen3vl_inference\\b3_continue2_stable_epoch01_bf16\\val\\predictions.jsonl",
+  "source_prediction_sha256": "62694d37e0e0fde9504486ea338c1fa622d4c9e3418e7572d99ebcb132fde950",
+  "source_adapter": "outputs/qwen3vl_qlora_continue2_stable/epoch_01",
+  "test_split_read": false,
+  "decision": {
+    "retain": true,
+    "role": "secondary frozen dish-numeric inference variant; raw E4 remains the primary B3 output",
+    "reason": "OOF dish MSE improves in all five fields; PMAE improves in four of five aggregate fields and generalizes consistently for calories/protein/fat, while carbohydrate PMAE and all text metrics decline.",
+    "item_weights_changed": false,
+    "test_split_read": false
+  }
+}

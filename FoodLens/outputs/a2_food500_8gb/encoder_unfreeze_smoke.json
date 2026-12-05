@@ -1,0 +1,17 @@
+{
+  "model": "a2_cnn_grid_attention_gru",
+  "config": "configs\\a2_food500_8gb.yaml",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "image_size": 224,
+  "sample_count": 1,
+  "caption_tokens": 8,
+  "unfreeze_layers": [
+    "layer4"
+  ],
+  "encoder_parameters_with_grad": 30,
+  "example_gradient_parameter": "encoder.backbone.layer4.0.conv1.weight",
+  "loss": 8.448660850524902,
+  "gpu_peak_allocated_gb": 0.548849152,
+  "gpu_peak_reserved_gb": 0.570425344
+}

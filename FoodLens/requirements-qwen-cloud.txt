@@ -1,0 +1,11 @@
+# Install PyTorch separately from the official selector for the rented host's CUDA runtime.
+transformers>=4.57.0,<5
+accelerate>=1.10,<2
+peft>=0.17,<1
+bitsandbytes>=0.47,<1
+safetensors>=0.6
+Pillow>=10.0
+PyYAML>=6.0
+tqdm>=4.66
+numpy>=1.26,<3
+pycocoevalcap==1.2

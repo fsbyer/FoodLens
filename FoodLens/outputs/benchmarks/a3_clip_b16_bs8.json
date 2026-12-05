@@ -1,0 +1,43 @@
+{
+  "status": "ok",
+  "oom_error": null,
+  "model": "a3_vit_transformer",
+  "config": "configs\\a3_clip_food500_8gb.yaml",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_total_bytes": 8585216000,
+  "image_size": 224,
+  "phase": "partial_unfreeze",
+  "unfreeze_layers": [
+    "layers.11"
+  ],
+  "batch_size": 8,
+  "warmup_steps": 1,
+  "measured_steps": 3,
+  "mean_step_seconds": 0.049015766665737225,
+  "images_per_second": 163.21278935726866,
+  "target_tokens_per_second": 3298.2584515948042,
+  "mean_token_ce": 8.576501528422037,
+  "gpu_peak_allocated_gb": 0.912448512,
+  "gpu_peak_reserved_gb": 1.052770304,
+  "observations": [
+    {
+      "seconds": 0.04701759999807109,
+      "images": 8,
+      "tokens": 152,
+      "loss": 8.651341438293457
+    },
+    {
+      "seconds": 0.054004300000087824,
+      "images": 8,
+      "tokens": 151,
+      "loss": 8.542684555053711
+    },
+    {
+      "seconds": 0.04602539999905275,
+      "images": 8,
+      "tokens": 182,
+      "loss": 8.535478591918945
+    }
+  ]
+}

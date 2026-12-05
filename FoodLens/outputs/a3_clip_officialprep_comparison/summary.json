@@ -1,0 +1,146 @@
+{
+  "split": "validation",
+  "validation_images": 993,
+  "baseline": {
+    "name": "A3-CLIP legacy shared preprocessing",
+    "transform_profile": "shared",
+    "best_epoch_by_validation_cider_d": 3,
+    "epochs_completed": 30,
+    "best_epoch_metrics": {
+      "BLEU-1": 0.281603341142901,
+      "BLEU-2": 0.12570430194323087,
+      "BLEU-3": 0.059478163378395045,
+      "BLEU-4": 0.022960834756656646,
+      "METEOR": 0.08480736413275713,
+      "ROUGE-L": 0.23081144542437027,
+      "CIDEr-D": 0.13775111217534539
+    },
+    "train_token_ce_at_best_epoch": 3.30678285662093,
+    "train_token_ce_first_epoch": 5.127673565130107,
+    "train_token_ce_last_epoch": 1.9012894953001231,
+    "last_epoch_cider_d": 0.10880399835912022,
+    "epoch_elapsed_seconds_sum": 3989.696535699997,
+    "peak_cuda_allocated_gb": 1.023216128,
+    "peak_cuda_reserved_gb": 1.084227584,
+    "prediction_path": "FoodLens\\outputs\\a3_clip_food500_8gb\\predictions\\20261202_182232\\epoch_003\\val_predictions.jsonl",
+    "generation_diagnostics": {
+      "samples": 993,
+      "unique_full_text_count_exact_normalized": 33,
+      "samples_beyond_first_occurrence_of_full_text": 960,
+      "fraction_samples_beyond_first_occurrence": 0.9667673716012085,
+      "samples_whose_caption_is_used_more_than_once": 988,
+      "fraction_samples_whose_caption_is_used_more_than_once": 0.9949647532729103,
+      "captions_with_any_adjacent_repeated_word": 0,
+      "adjacent_repeated_word_pairs_per_1000_tokens": 0.0,
+      "captions_with_repeated_bigram": 82,
+      "repeated_bigram_excess_total": 247,
+      "mean_word_tokens": 19.77240684793555,
+      "median_word_tokens": 19,
+      "definition": "Full text lowercased and whitespace-collapsed. Excess=sample count minus unique count; repeated-caption samples count all samples whose normalized text appears at least twice. Words use regex [a-z0-9]+ optionally followed by apostrophe+s; repeated bigram excess counts occurrences beyond the first within each caption."
+    }
+  },
+  "corrected": {
+    "name": "A3-CLIP OpenCLIP official preprocessing",
+    "transform_profile": "open_clip_vit_b16",
+    "best_epoch_by_validation_cider_d": 3,
+    "epochs_completed": 30,
+    "best_epoch_metrics": {
+      "BLEU-1": 0.2692705662654594,
+      "BLEU-2": 0.11341007817583924,
+      "BLEU-3": 0.05324254473218265,
+      "BLEU-4": 0.01883634087248528,
+      "METEOR": 0.07620119899458004,
+      "ROUGE-L": 0.2226853903142077,
+      "CIDEr-D": 0.12085440517864007
+    },
+    "train_token_ce_at_best_epoch": 3.304950737246796,
+    "train_token_ce_first_epoch": 5.127639455562037,
+    "train_token_ce_last_epoch": 1.8933631283313859,
+    "last_epoch_cider_d": 0.10187372329977505,
+    "epoch_elapsed_seconds_sum": 4904.370630300014,
+    "peak_cuda_allocated_gb": 1.023479296,
+    "peak_cuda_reserved_gb": 1.086324736,
+    "prediction_path": "FoodLens\\outputs\\a3_clip_food500_officialprep_8gb\\predictions\\20261202_213441\\epoch_003\\val_predictions.jsonl",
+    "generation_diagnostics": {
+      "samples": 993,
+      "unique_full_text_count_exact_normalized": 8,
+      "samples_beyond_first_occurrence_of_full_text": 985,
+      "fraction_samples_beyond_first_occurrence": 0.9919436052366566,
+      "samples_whose_caption_is_used_more_than_once": 992,
+      "fraction_samples_whose_caption_is_used_more_than_once": 0.998992950654582,
+      "captions_with_any_adjacent_repeated_word": 0,
+      "adjacent_repeated_word_pairs_per_1000_tokens": 0.0,
+      "captions_with_repeated_bigram": 429,
+      "repeated_bigram_excess_total": 1285,
+      "mean_word_tokens": 18.11178247734139,
+      "median_word_tokens": 19,
+      "definition": "Full text lowercased and whitespace-collapsed. Excess=sample count minus unique count; repeated-caption samples count all samples whose normalized text appears at least twice. Words use regex [a-z0-9]+ optionally followed by apostrophe+s; repeated bigram excess counts occurrences beyond the first within each caption."
+    }
+  },
+  "comparison": {
+    "BLEU-1": -0.012332774877441555,
+    "BLEU-2": -0.01229422376739163,
+    "BLEU-3": -0.006235618646212394,
+    "BLEU-4": -0.004124493884171368,
+    "METEOR": -0.008606165138177094,
+    "ROUGE-L": -0.008126055110162567,
+    "CIDEr-D": -0.016896706996705313
+  },
+  "preflight": {
+    "config": "FoodLens\\configs\\a3_clip_food500_officialprep_8gb.yaml",
+    "split_used_for_gradient_check": "train",
+    "validation_image_for_preprocess_check": "Mongolian_beef/Mongolian_beef_0034.jpg",
+    "validation_image_source_size": [
+      575,
+      575
+    ],
+    "validation_tensor_shape": [
+      3,
+      224,
+      224
+    ],
+    "official_eval_transform_exact_match": true,
+    "open_clip": {
+      "version": "2.32.0",
+      "model": "ViT-B-16-quickgelu",
+      "pretrained_tag": "openai",
+      "image_size": 224,
+      "interpolation": "bicubic",
+      "resize_mode": "shortest",
+      "mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ]
+    },
+    "train_transform": "RandomResizedCrop(224, scale=(0.9,1.0), ratio=(0.75,1.3333), bicubic, antialias=True) -> RGB -> ToTensor -> CLIP Normalize",
+    "eval_transform": "Resize(shortest side=224, bicubic, antialias=True) -> CenterCrop(224) -> RGB -> ToTensor -> CLIP Normalize",
+    "device": "cuda",
+    "train_sample": "Buttercream/Buttercream_0002.jpg",
+    "encoder_memory_shape": [
+      1,
+      196,
+      512
+    ],
+    "grid_shape": [
+      14,
+      14
+    ],
+    "encoder_memory_finite": true,
+    "frozen_encoder_no_grad": true,
+    "frozen_phase_decoder_grad_finite": true,
+    "unfrozen_last_layer_encoder_grad_finite": true,
+    "frozen_phase_loss": 8.733176231384277,
+    "unfrozen_phase_loss": 8.655213356018066,
+    "total_parameters": 108119909,
+    "peak_cuda_allocated_gb": 0.60995584,
+    "scope": "One train-image forward/backward and one validation-image preprocessing check; no optimizer step or test data."
+  },
+  "protocol": "Same fixed Food-500 Cap train/validation manifests, vocabulary, A3 decoder, seed and training schedule; checkpoint selected by validation CIDEr-D; both use greedy validation decoding. The sole intended change is replacing the legacy shared image transforms/input normalization path with the matching OpenCLIP ViT-B/16 OpenAI preprocessing profile.",
+  "selection_caveat": "This is one controlled retraining, not a replicated seed study. Preprocessing includes crop/resize/interpolation/normalization differences, so the comparison estimates the bundled preprocessing correction rather than isolating each transform operation."
+}

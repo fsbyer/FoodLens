@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_total_bytes": 8585216000,
+  "clip_dependencies": {
+    "open_clip_torch": "2.32.0",
+    "timm": "1.0.31",
+    "huggingface-hub": "2.5.0",
+    "ftfy": "6.3.1",
+    "safetensors": "0.8.0"
+  },
+  "clip_weight_manifest": {
+    "model": "timm/vit_base_patch16_clip_224.openai",
+    "source": "OpenCLIP ViT-B-16-quickgelu pretrained=openai",
+    "revision": "977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d",
+    "bytes": 598516980,
+    "sha256": "4B8699299B1E8997753C64B052BA32031449D5D853F55A039148560EE02B820F"
+  }
+}
